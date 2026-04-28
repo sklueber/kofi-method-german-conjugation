@@ -1,13 +1,18 @@
-# Kofi Method German with Anki - Beta (Subject to change)
+# Kofi Method German with Anki - Fork of [vonkoff's Deck](https://ankiweb.net/shared/info/778251741?cb=1704294165043)
 
-<img src="logo/kofi-logo.png" width="200" height="200">
-
-🤖: AI-made image
 
 Inspired by [Lisardo's Kofi Method](https://www.asiteaboutnothing.net/w_ultimate_italian_conjugation.html#:~:text=What%20is%20the%20KOFI%20Method,to%20formally%20study%20the%20language)
 
-### Link to AnkiWeb
-[Anki Web](https://ankiweb.net/shared/info/778251741?cb=1704294165043)
+
+## Changes in this Fork
+
+- **Contextual sentences** — each verb has a grammatically correct sentence with a short context word (e.g. `nach Hause`, `alles`) for sensical clozes.
+- **Verbs ordered by frequency** — deck now opens with `sein`, `haben`, `werden`, then modal verbs, then the rest. Added `wollen` which was previously missing.
+- **Konjunktiv I added** — indirect speech cards (`Er sagt, dass er [form].`) for all verbs, derived programmatically.
+- **Natural Partizip II sentences** — each verb now specifies its auxiliary (`hat`/`ist`), so cards show `Er hat geschrieben` / `Er ist gegangen` instead of a passive construction.
+- **Ablautreihen notes** — every verb's note lists its vowel-change class and the other verbs in the deck that share it (e.g. `Ablaut ei→ie→ie: bleiben, schreiben, steigen, ...`).
+- **Built-in Anki TTS** — no Azure account or API key needed. Audio is handled by Anki's native TTS engine.
+- **Stable card IDs** — cards now use deterministic IDs based on verb + tense + person, so re-importing the deck won't duplicate cards.
 
 ## What's Included
 
@@ -19,132 +24,137 @@ Here is the list of verbs. The numbers tell you how many cards to add when you'r
 https://jakubmarian.com/list-of-irregular-strong-german-verbs/
 
 (List of Verbs)
-1. Können: 21 cards
-2. Müssen: 21 cards
-3. Sollen: 15 cards
-4. Dürfen: 21 cards
-5. Mögen: 21 cards
-6. Befehlen: 23 cards
-7. Beginnen: 23 cards
-8. Bekommen: 23 cards
-9. Beweisen: 23 cards
-10. Betrügen: 23 cards
-11. Biegen: 23 cards
-12. Bieten: 23 cards
-13. Binden: 23 cards
-14. Bitten: 23 cards
-15. Blasen: 23 cards
-16. Bleiben: 23 cards
-17. Braten: 23 cards
-18. Brechen: 23 cards
-19. Brennen: 23 cards
-20. Bringen: 23 cards
-21. Denken: 23 cards
-22. Empfehlen: 23 cards
-23. Essen: 23 cards
-24. Fahren: 23 cards
-25. Fallen: 23 cards
-26. Fangen: 23 cards
-27. Finden: 23 cards
-28. Fliegen: 23 cards
-29. Fliehen: 23 cards
-30. Fressen: 23 cards
-31. Frieren: 23 cards
-32. Geben: 23 cards
-33. Gedeihen: 23 cards
-34. Gehen: 23 cards
-35. Gelten: 23 cards
-36. Geschehen: 9 cards
-37. Gewinnen: 23 cards
-38. Gleichen: 23 cards
-39. Gleiten: 23 cards
-40. Graben: 23 cards
-41. Greifen: 23 cards
-42. Halten: 23 cards
-43. Heben: 23 cards
-44. Helfen: 23 cards
-45. Kennen: 23 cards
-46. Klingen: 23 cards
-47. Kommen: 23 cards
-48. Kriechen: 23 cards
-49. Lassen: 23 cards
-50. Laufen: 23 cards
-51. Leiden: 23 cards
-52. Leihen: 23 cards
-53. Lügen: 23 cards
-54. Messen: 23 cards
-55. Nehmen: 23 cards
-56. Nennen: 23 cards
-57. Pfeifen: 23 cards
-58. Reiben: 23 cards
-59. Reiten: 23 cards
-60. Rennen: 23 cards
-61. Riechen: 23 cards
-62. Rufen: 23 cards
-63. Scheiden: 23 cards
-64. Scheinen: 23 cards
-65. Schieben: 23 cards
-66. Schlafen: 23 cards
-67. Schlagen: 23 cards
-68. Schneiden: 23 cards
-69. Schreiben: 23 cards
-70. Schreien: 17 cards
-71. Schweigen: 23 cards
-72. Schwimmen: 23 cards
-73. Schwingen: 23 cards
-74. Schwören: 23 cards
-75. Sehen: 23 cards
-76. Senden: 23 cards
-77. Singen: 23 cards
-78. Sinken: 23 cards
-79. Sitzen: 23 cards
-80. Sprechen: 23 cards
-81. Springen: 23 cards
-82. Stechen: 23 cards
-83. Stehen: 23 cards
-84. Stehlen: 23 cards
-85. Steigen: 23 cards
-86. Sterben: 23 cards
-87. Stinken: 23 cards
-88. Streichen: 23 cards
-89. Streiten: 23 cards
-90. Tragen: 23 cards
-91. Treffen: 23 cards
-92. Treiben: 23 cards
-93. Treten: 23 cards
-94. Trinken: 23 cards
-95. Trügen: 23 cards
-96. Verbergen: 23 cards
-97. Verderben: 23 cards
-98. Verlieren: 23 cards
-99. Vermeiden: 23 cards
-100. Verschwinden: 23 cards
-101. Verzeihen: 23 cards
-102. Waschen: 23 cards
-103. Wenden: 17 cards
-104. Werben: 23 cards
-105. Werfen: 23 cards
-106. Wissen: 23 cards
-107. Ziehen: 23 cards
-108. Zwingen: 23 cards
+1. Sein: 29 cards
+2. Haben: 29 cards
+3. Werden: 29 cards
+4. Können: 27 cards
+5. Müssen: 27 cards
+6. Wollen: 27 cards
+7. Sollen: 21 cards
+8. Dürfen: 27 cards
+9. Mögen: 27 cards
+10. Gehen: 29 cards
+11. Kommen: 29 cards
+12. Geben: 29 cards
+13. Sehen: 29 cards
+14. Lassen: 29 cards
+15. Stehen: 29 cards
+16. Bleiben: 29 cards
+17. Bringen: 29 cards
+18. Nehmen: 29 cards
+19. Wissen: 29 cards
+20. Finden: 29 cards
+21. Sprechen: 29 cards
+22. Fahren: 29 cards
+23. Halten: 29 cards
+24. Fallen: 29 cards
+25. Laufen: 29 cards
+26. Denken: 29 cards
+27. Schreiben: 29 cards
+28. Essen: 29 cards
+29. Schlagen: 29 cards
+30. Treffen: 29 cards
+31. Rufen: 29 cards
+32. Tragen: 29 cards
+33. Ziehen: 29 cards
+34. Treten: 29 cards
+35. Werfen: 29 cards
+36. Sterben: 29 cards
+37. Verlieren: 29 cards
+38. Stehlen: 29 cards
+39. Sitzen: 29 cards
+40. Steigen: 29 cards
+41. Brechen: 29 cards
+42. Wenden: 23 cards
+43. Helfen: 29 cards
+44. Beginnen: 29 cards
+45. Senden: 29 cards
+46. Nennen: 29 cards
+47. Kennen: 29 cards
+48. Schlafen: 29 cards
+49. Gewinnen: 29 cards
+50. Bekommen: 29 cards
+51. Reiten: 29 cards
+52. Heben: 29 cards
+53. Bitten: 29 cards
+54. Fliegen: 29 cards
+55. Trinken: 29 cards
+56. Biegen: 29 cards
+57. Reiben: 29 cards
+58. Greifen: 29 cards
+59. Streichen: 29 cards
+60. Schneiden: 29 cards
+61. Leiden: 29 cards
+62. Schweigen: 29 cards
+63. Scheinen: 29 cards
+64. Fangen: 29 cards
+65. Messen: 29 cards
+66. Rennen: 29 cards
+67. Schwimmen: 29 cards
+68. Singen: 29 cards
+69. Schreien: 23 cards
+70. Waschen: 29 cards
+71. Treiben: 29 cards
+72. Streiten: 29 cards
+73. Brennen: 29 cards
+74. Schieben: 29 cards
+75. Binden: 29 cards
+76. Bieten: 29 cards
+77. Gelten: 29 cards
+78. Verschwinden: 29 cards
+79. Stechen: 29 cards
+80. Sinken: 29 cards
+81. Riechen: 29 cards
+82. Werben: 29 cards
+83. Klingen: 29 cards
+84. Springen: 29 cards
+85. Frieren: 29 cards
+86. Schwingen: 29 cards
+87. Schwören: 29 cards
+88. Pfeifen: 29 cards
+89. Empfehlen: 29 cards
+90. Beweisen: 29 cards
+91. Verbergen: 29 cards
+92. Verzeihen: 29 cards
+93. Verderben: 29 cards
+94. Gleichen: 29 cards
+95. Graben: 29 cards
+96. Gleiten: 29 cards
+97. Fliehen: 29 cards
+98. Geschehen: 15 cards
+99. Betrügen: 29 cards
+100. Befehlen: 29 cards
+101. Blasen: 29 cards
+102. Gedeihen: 29 cards
+103. Fressen: 29 cards
+104. Braten: 29 cards
+105. Kriechen: 29 cards
+106. Trügen: 29 cards
+107. Stinken: 29 cards
+108. Lügen: 29 cards
+109. Leihen: 29 cards
+110. Vermeiden: 29 cards
+111. Zwingen: 29 cards
+112. Scheiden: 29 cards
 
 List of Tags:
-1. By Subject
-- tag:subject:ich
-- tag:subject:du
-- tag:subject:er/sie/es
-- tag:subject:wir
-- tag:subject:ihr
-- tag:subject:sie/Sie
-- tag:subject:ihr/Sie
+1. By Person
+- tag:person:ich
+- tag:person:du
+- tag:person:er/sie/es
+- tag:person:wir
+- tag:person:ihr
+- tag:person:sie/Sie
+- tag:person:ihr/Sie
 
 2. By Tense
 - tag:tense:Infinitiv
-- tag:tense:Partizip_I
-- tag:tense:Partizip_II
 - tag:tense:Imperativs
 - tag:tense:Präsens
 - tag:tense:Indikativ_Präteritum
+- tag:tense:Partizip_I
+- tag:tense:Partizip_II
+- tag:tense:Konjunktiv_I
 - tag:tense:Konjunktiv_II_Präteritum
 
 3. By Verb Ending
@@ -154,21 +164,22 @@ List of Tags:
 
 4. By German Verb Name
 - tag:verb:sterben
-- tags:verb:kriechen
-- tags:verb:messen
+- tag:verb:kriechen
+- tag:verb:messen
 … etc. from verb list
 
-7. Misc Tags
+5. Misc Tags
 - tag:modal_verb
 
 ## Conjugation Forms Included
 
 - Präsens (Present Tense): "Du sprichst" (You speak)
 - Indikativ Präteritum (Simple Past Tense): "Du sprachst" (You spoke)
-- Konjunktiv II Präteritum (Subjunctive Past Tense): "Du sprächest" (You spoke)
+- Konjunktiv I (Indirect Speech): "Er sagt, dass du sprechest" (He says that you speak)
+- Konjunktiv II Präteritum (Subjunctive): "Du sprächest" (You would speak)
 - Imperativ (Imperative Mood): "Sprich!" (Speak!)
 - Partizip I (Present Participle): "sprechend" (speaking)
-- Partizip II (Past Participle): "gesprochen" (spoken)
+- Partizip II (Past Participle): "Er hat gesprochen" (He has spoken)
 - Infinitiv mit zu (Infinitive with "zu"): "zu sprechen" (to speak)
 
 These forms are the building blocks of German verb conjugation.
@@ -183,34 +194,22 @@ If you would like to do the same follow these instructions:
 2. You should see a search field with placeholder text saying "Search cards/notes..."
 3. Type in the text within the parentheses -> ("deck:KOFI German" tag:tense:Konjunktiv_II_Präteritum -tag:modal_verb)
 4. Click on the first field and then scroll all the way to bottom. Shift + Left Click on the last field.
-5. Right click and the menu should show "Cards" at the bottom. Hover over that and click  a
+5. Right click → Cards → Suspend
 
 ## Why Not the Rest of the Forms?
 
-While other tenses and forms exist in German, they can often be formed using the key forms included in this deck:
+The compound tenses aren't drilled directly because they're compositional — once you know the parts, you can build them yourself. `sein`, `haben`, and `werden` are included in the deck so you have all the building blocks:
 
-- Perfekt (Present Perfect): haben/sein (in Präsens form) + Partizip II
-  "Du hast gesprochen" (You have spoken)
-
-- Plusquamperfekt (Past Perfect): haben/sein (in Präteritum form) + Partizip II
-  "Du hattest gesprochen" (You had spoken)
-
-- Futur I (Future I): werden (in Präsens form) + Infinitiv
-  "Du wirst sprechen" (You will speak)
-
-- Futur II (Future Perfect): werden (in Präsens form) + Partizip II + haben/sein (Infinitiv)
-  "Du wirst gesprochen haben" (You will have spoken)
-
-- Konjunktiv I and II (Subjunctive I and II): Based on Präsens or Präteritum forms
-  Konjunktiv I: "Du sprechest" (You speak, indirect speech)
+- Perfekt (Present Perfect): haben/sein (Präsens) + Partizip II → "Du hast gesprochen"
+- Plusquamperfekt (Past Perfect): haben/sein (Präteritum) + Partizip II → "Du hattest gesprochen"
+- Futur I (Future I): werden (Präsens) + Infinitiv → "Du wirst sprechen"
+- Futur II (Future Perfect): werden (Präsens) + Partizip II + haben/sein (Infinitiv) → "Du wirst gesprochen haben"
 
 You should still give a glance at the other forms and can do so through [Duden.de](https://www.duden.de/konjugation/sprechen).
 
 
-## Steps to setup (WORK IN PROGRESS)
+## Steps to setup
 
-Steps:
-
-1. Setup Azure Ai Services account https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-started-text-to-speech?tabs=macos%2Cterminal&pivots=programming-language-python
-
-- Explain the amount created should not cost them anything since 500,000 use of characters is free
+1. Install [uv](https://github.com/astral-sh/uv) and run `uv sync` to install dependencies.
+2. Run `python create_anki.py` to generate `kofi_german_conjugation.apkg`.
+3. Import the `.apkg` file into Anki. TTS audio is handled automatically by Anki — no external services required.
