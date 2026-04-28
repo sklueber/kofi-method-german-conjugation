@@ -1,30 +1,45 @@
 import genanki
 import os
-from utils.speech import synthesize_speech, synthesize_template_speech, conjugated_audio
 from utils.constants import kofi_css, templates, ge_deck_id, ge_deck_name
 from utils.helpers import (
     parse_verb_file,
+    get_konjunktiv1_forms,
     get_tags,
     make_note,
     order_notes,
     verb_summary,
+    auxiliary_verbs,
 )
+from utils.constants import modal_verbs
 
 
-# # PRASENS, Konjunktiv II: Präteritum,
-# # Indikativ: Präteritum
-# word = person + " " + form
-# sentence = get_sentence_template(tense, word, verb_name)
-def get_sentence_template(tense, form, infinitive, person=""):
-    person_with_space = f"{person} " if person else ""
-    sentence_template = templates.get(tense, "").format(
-        form, infinitive, person_with_space
-    )
-    if tense == "Infinitive":
-        sentence = sentence_template.replace("[...]", f"{{c1::{tense}}}")
+def get_sentence_template(tense, form, infinitive, person="", auxiliary="", context=""):
+    """Returns (header, sentence) where sentence contains the cloze field content."""
+    # Konjunktiv I has "Er sagt, dass …" before the person — no capitalization there
+    if tense == "Konjunktiv I":
+        person_display = person
     else:
-        sentence = sentence_template.replace("[...]", f"{{c1::{form}}}")
-    return sentence
+        person_display = person[:1].upper() + person[1:] if person else ""
+    person_with_space = f"{person_display} " if person else ""
+    auxiliary_with_space = f"{auxiliary} " if auxiliary else ""
+
+    # Context goes before the verb in SOV positions (dass-clause, Perfekt, Infinitiv_zu_obj); after elsewhere
+    if context:
+        if tense in ("Konjunktiv I", "Partizip II", "Infinitiv_zu_obj"):
+            context_html = f'<span class="de_hint">{context}</span>'
+        else:
+            context_html = f' <span class="de_hint">{context}</span>'
+    else:
+        context_html = ""
+
+    header_template, sentence_template = templates.get(tense, ("", ""))
+    header = header_template.format(
+        form, infinitive, person_with_space, auxiliary_with_space, person, context_html
+    )
+    sentence = sentence_template.format(
+        form, infinitive, person_with_space, auxiliary_with_space, person, context_html
+    ).replace("[...]", f"{{c1::{form}}}")
+    return header, sentence
 
 
 def create_anki_deck(verb_data):
@@ -32,23 +47,25 @@ def create_anki_deck(verb_data):
         model_id=391834738,
         name="Kofi German Conjugation Model",
         fields=[
-            {"name": "Prompt"},
+            {"name": "Sentence"},
+            {"name": "Header"},
             {"name": "UUID"},
             {"name": "Notes"},
-            {"name": "Sound"},
         ],
         templates=[
             {
                 "name": "Cloze",
-                "qfmt": "{{cloze:Prompt}}",
-                "afmt": """{{cloze:Prompt}}<br>
-            {{Sound}}
+                "qfmt": "{{Header}}<br>{{cloze:Sentence}}",
+                "afmt": """{{Header}}<br>{{cloze:Sentence}}<br>
+            [anki:tts lang=de_DE]{{cloze:Sentence}}[/anki:tts]
             <div class="back">
+            {{#Notes}}
             <br /><br />
             &mdash;<br />
-            Notes:{{Notes}}
+            {{Notes}}
             <br />
             &mdash;<br />
+            {{/Notes}}
 
             {{#Tags}}
             <span class='tag_SECTION'>
@@ -62,20 +79,10 @@ def create_anki_deck(verb_data):
         model_type=genanki.Model.CLOZE,
     )
 
-    audio_files = []
-    """
-    Need to find a way to included in Anki without autoplay
-    Or not at all
-    """
-    # audio_files = synthesize_template_speech()
-    # print("Audio files to be included in the package:", audio_files)
-
     with open("results.txt", "w+") as file:
 
         all_notes = []
-        for verb_name, note, conjugations in verb_data:
-            word_folder = os.path.join("audio_files", verb_name)
-            os.makedirs(word_folder, exist_ok=True)
+        for verb_name, note, aux, context, conjugations in verb_data:
 
             file.write(f"VERB: {verb_name}\n")
             file.write(f"NOTE: {note}\n")
@@ -83,19 +90,17 @@ def create_anki_deck(verb_data):
 
                 # PARTIZIP I and PARTIZIP II
                 if tense in ["Partizip I", "Partizip II"]:
-                    # Split the conjugations into individual forms
                     forms = conjs.split()
 
                     for form in forms:
                         form = form.translate({ord(i): None for i in "!,"})
-                        sentence = get_sentence_template(tense, form, verb_name)
-                        file.write(f"{sentence}\n")
+                        if tense == "Partizip II":
+                            header, sentence = get_sentence_template(tense, form, verb_name, auxiliary=aux, context=context)
+                        else:
+                            header, sentence = get_sentence_template(tense, form, verb_name)
+                        file.write(f"{header}<br>{sentence}\n")
                         tags = get_tags(tense, verb_name)
-                        audio = conjugated_audio(verb_name, form)
-                        audio_files.append(audio)
-                        all_notes.append(
-                            make_note(kofi_model, sentence, note, tags, audio)
-                        )
+                        all_notes.append(make_note(kofi_model, header, sentence, note, tags))
                 else:
 
                     forms = conjs.split()
@@ -107,46 +112,49 @@ def create_anki_deck(verb_data):
                             singular = person
                             plural = form
                             for i, imperativ in enumerate([singular, plural]):
-                                sentence = get_sentence_template(
-                                    tense, imperativ, verb_name
-                                )
                                 subject = "du" if i == 0 else "ihr/Sie"
-                                tags = get_tags(tense, verb_name, subject)
-                                audio = conjugated_audio(verb_name, imperativ)
-                                audio_files.append(audio)
-                                all_notes.append(
-                                    make_note(kofi_model, sentence, note, tags, audio)
+                                header, sentence = get_sentence_template(
+                                    tense, imperativ, verb_name, person=subject, context=context
                                 )
-                                file.write(f"{sentence}\n")
+                                tags = get_tags(tense, verb_name, subject)
+                                all_notes.append(make_note(kofi_model, header, sentence, note, tags))
+                                file.write(f"{header}<br>{sentence}\n")
                             continue
 
-                        # PRASENS, Konjunktiv II: Präteritum,
-                        # Indikativ: Präteritum
-                        sentence = get_sentence_template(tense, form, verb_name, person)
-                        file.write(f"{sentence}\n")
+                        header, sentence = get_sentence_template(tense, form, verb_name, person, context=context)
+                        file.write(f"{header}<br>{sentence}\n")
                         tags = get_tags(tense, verb_name, person)
-                        # Gesehen only 3rd person exists
                         if "–" in sentence:
                             continue
 
-                        audio = conjugated_audio(verb_name, form)
-                        audio_files.append(audio)
-                        all_notes.append(
-                            make_note(kofi_model, sentence, note, tags, audio)
-                        )
-            # INFINITIVS
-            # Get the third word which is the 3rd person form
+                        all_notes.append(make_note(kofi_model, header, sentence, note, tags))
 
+            # KONJUNKTIV I — derived from infinitive stem
+            for person, form in get_konjunktiv1_forms(verb_name).items():
+                header, sentence = get_sentence_template("Konjunktiv I", form, verb_name, person, context=context)
+                file.write(f"{header}<br>{sentence}\n")
+                tags = get_tags("Konjunktiv I", verb_name, person)
+                all_notes.append(make_note(kofi_model, header, sentence, note, tags))
+
+
+            # INFINITIV — contrast 3rd-person present vs infinitive for all verbs
             third_person_present = conjugations["Präsens"].split()[5]
-            sentence = get_sentence_template(
-                "Infinitiv", verb_name, third_person_present
+            aux_objects = {"sein": "pünktlich ", "haben": "Geduld ", "werden": "Lehrer "}
+            if verb_name in modal_verbs:
+                inf_tense = "Infinitiv_modal"
+                inf_context = ""
+            elif verb_name in auxiliary_verbs:
+                inf_tense = "Infinitiv_zu_obj"
+                inf_context = aux_objects[verb_name]
+            else:
+                inf_tense = "Infinitiv"
+                inf_context = ""
+            header, sentence = get_sentence_template(
+                inf_tense, verb_name, third_person_present, context=inf_context
             )
-            file.write(f"{sentence}\n")
+            file.write(f"{header}<br>{sentence}\n")
             tags = get_tags("Infinitiv", verb_name)
-            audio = conjugated_audio(verb_name, verb_name)
-            audio_files.append(audio)
-            all_notes.append(make_note(kofi_model, sentence, note, tags, audio))
-            break
+            all_notes.append(make_note(kofi_model, header, sentence, note, tags))
 
     ordered_notes = order_notes(all_notes)
     my_deck = genanki.Deck(deck_id=ge_deck_id, name=ge_deck_name)
@@ -155,12 +163,10 @@ def create_anki_deck(verb_data):
     for note, _ in ordered_notes:
         my_deck.add_note(note)
 
-    return my_deck, audio_files
+    return my_deck
 
 
 # Main execution
 verb_data = parse_verb_file("Konjugationen.txt")
-anki_deck, audio_files = create_anki_deck(verb_data)
-genanki.Package(anki_deck, media_files=audio_files).write_to_file(
-    "kofi_german_conjugation.apkg"
-)
+anki_deck = create_anki_deck(verb_data)
+genanki.Package(anki_deck).write_to_file("kofi_german_conjugation.apkg")

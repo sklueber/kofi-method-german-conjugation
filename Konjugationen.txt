@@ -1,864 +1,1229 @@
-#### zu befehlen
-Note:
-Präsens: ich befehle du befiehlst er befiehlt wir befehlen ihr befehlt Sie befehlen
-Ind. Präteritum: ich befahl du befahlst er befahl wir befahlen ihr befahlt Sie befahlen
-Sub. Präteritum: ich beföhle du beföhlst er beföhle wir beföhlen ihr beföhlt Sie beföhlen
-Imperativs: befiehl! befehlt!
-Partizip I: befehlend
-Partizip II: befohlen
-#### zu beginnen
-Note:
-Präsens: ich beginne du beginnst er beginnt wir beginnen ihr beginnt Sie beginnen
-Ind. Präteritum: ich begann du begannst er begann wir begannen ihr begannt Sie begannen
-Sub. Präteritum: ich begönne du begönnst er begönne wir begönnen ihr begönnt Sie begönnen
-Imperativs: beginn, beginnt!
-Partizip I: beginnend
-Partizip II: begonnen
-#### zu bekommen
-Note:
-Präsens: ich bekomme du bekommst er bekommt wir bekommen ihr bekommt Sie bekommen
-Ind. Präteritum: ich bekam du bekamst er bekam wir bekamen ihr bekamt Sie bekamen
-Sub. Präteritum: ich bekäme du bekämst er bekäme wir bekämen ihr bekämt Sie bekämen
-Imperativs: bekomm, bekommt!
-Partizip I: bekommend
-Partizip II: bekommen
-#### zu beweisen
-Note:
-Präsens: ich beweise du beweist er beweist wir beweisen ihr beweist Sie beweisen
-Ind. Präteritum: ich bewies du bewiesest er bewies wir bewiesen ihr bewiest Sie bewiesen
-Sub. Präteritum: ich bewiese du bewiesest er bewiese wir bewiesen ihr bewieset Sie bewiesen
-Imperativs: beweis, beweist!
-Partizip I: beweisend
-Partizip II: bewiesen
-#### zu betrügen
-Note:
-Präsens: ich betrüge du betrügst er betrügt wir betrügen ihr betrügt Sie betrügen
-Ind. Präteritum: ich betrog du betrogst er betrog wir betrogen ihr betrogt Sie betrogen
-Sub. Präteritum: ich betröge du betrögst er betröge wir betrögen ihr betrögt Sie betrögen
-Imperativs: betrüg, betrügt!
-Partizip I: betrügend
-Partizip II: betrogen
-#### zu biegen
-Note: In the sense of bending, the auxiliary verb is “haben” (e.g. “ich habe das Rohr gebogen”). In the sense of turning, which is used mostly with the prefix “ab-”, the auxiliary verb is “sein”, e.g. “ich bin rechts abgebogen”.
-Präsens: ich biege du biegst er biegt wir biegen ihr biegt Sie biegen
-Ind. Präteritum: ich bog du bogst er bog wir bogen ihr bogt Sie bogen
-Sub. Präteritum: ich böge du bögest er böge wir bögen ihr böget Sie bögen
-Imperativs: bieg, biegt!
-Partizip I: biegend
-Partizip II: gebogen
-#### zu bieten
-Note:
-Präsens: ich biete du bietest er bietet wir bieten ihr bietet Sie bieten
-Ind. Präteritum: ich bot du botst er bot wir boten ihr botet Sie boten
-Sub. Präteritum: ich böte du bötest er böte wir böten ihr bötet Sie böten
-Imperativs: biet, bietet!
-Partizip I: bietend
-Partizip II: geboten
-#### zu binden
-Note:
-Präsens: ich binde du bindest er bindet wir binden ihr bindet Sie binden
-Ind. Präteritum: ich band du bandst er band wir banden ihr bandet Sie banden
-Sub. Präteritum: ich bände du bändest er bände wir bänden ihr bändet Sie bänden
-Imperativs: bind, bindet!
-Partizip I: bindend
-Partizip II: gebunden
-#### zu bitten
-Note:
-Präsens: ich bitte du bittest er bittet wir bitten ihr bittet Sie bitten
-Ind. Präteritum: ich bat du batst er bat wir baten ihr batet Sie baten
-Sub. Präteritum: ich bäte du bätest er bäte wir bäten ihr bätet Sie bäten
-Imperativs: bitt, bittet!
-Partizip I: bittend
-Partizip II: gebeten
-#### zu blasen
-Note:
-Präsens: ich blase du bläst er bläst wir blasen ihr blast Sie blasen
-Ind. Präteritum: ich blies du bliest er blies wir bliesen ihr bliest Sie bliesen
-Sub. Präteritum: ich bliese du bliesest er bliese wir bliesen ihr blieset Sie bliesen
-Imperativs: blas, blast!
-Partizip I: blasend
-Partizip II: geblasen
-#### zu bleiben
-Note:
-Präsens: ich bleibe du bleibst er bleibt wir bleiben ihr bleibt Sie bleiben
-Ind. Präteritum: ich blieb du bliebst er blieb wir blieben ihr bliebt Sie blieben
-Sub. Präteritum: ich bliebe du bliebest er bliebe wir blieben ihr bliebet Sie blieben
-Imperativs: bleib, bleibt!
-Partizip I: bleibend
-Partizip II: geblieben
-#### zu braten
-Note:
-Präsens: ich brate du brätst er brät wir braten ihr bratet Sie braten
-Ind. Präteritum: ich briet du brietst er briet wir brieten ihr brietet Sie brieten
-Sub. Präteritum: ich briete du brietest er briete wir brieten ihr brietet Sie brieten
-Imperativs: brat, bratet!
-Partizip I: bratend
-Partizip II: gebraten
-#### zu brechen
-Note: If someone has broken something, “er hat es gebrochen”. If something has broken by itself, “es ist gebrochen”.
-Präsens: ich breche du brichst er bricht wir brechen ihr brecht Sie brechen
-Ind. Präteritum: ich brach du brachst er brach wir brachen ihr bracht Sie brachen
-Sub. Präteritum: ich bräche du brächst er bräche wir brächen ihr brächt Sie brächen
-Imperativs: brich! brecht!
-Partizip I: brechend
-Partizip II: gebrochen
-#### zu brennen
-Note:
-Präsens: ich brenne du brennst er brennt wir brennen ihr brennt Sie brennen
-Ind. Präteritum: ich brannte du branntest er brannte wir brannten ihr branntet Sie brannten
-Sub. Präteritum: ich brennte du brenntest er brennte wir brennten ihr brenntet Sie brennten
-Imperativs: brenn, brennt!
-Partizip I: brennend
-Partizip II: gebrannt
-#### zu bringen
-Note:
-Präsens: ich bringe du bringst er bringt wir bringen ihr bringt Sie bringen
-Ind. Präteritum: ich brachte du brachtest er brachte wir brachten ihr brachtet Sie brachten
-Sub. Präteritum: ich brächte du brächtest er brächte wir brächten ihr brächtet Sie brächten
-Imperativs: bring, bringt!
-Partizip I: bringend
-Partizip II: gebracht
-#### zu denken
-Note:
-Präsens: ich denke du denkst er denkt wir denken ihr denkt Sie denken
-Ind. Präteritum: ich dachte du dachtest er dachte wir dachten ihr dachtet Sie dachten
-Sub. Präteritum: ich dächte du dächtest er dächte wir dächten ihr dächtet Sie dächten
-Imperativs: denk, denkt!
-Partizip I: denkend
-Partizip II: gedacht
-#### zu dürfen
-Note: The first person singular is “ichdarf”. For subjunctive, only “dürfte” is possible (“würde dürfen” does not exist). In the past, “durfte” is usually preferred. When used with another infinitive, past participle changes to the infinitive, e.g. “ich habe es machen dürfen”.
+####
+zu sein
+Aux: ist
+Kontext: hier
+Note: Hilfsverb: bildet Perfekt von Bewegungs- und Zustandsverben.
+Präsens: ich bin du bist er ist wir sind ihr seid Sie sind
+Ind. Präteritum: ich war du warst er war wir waren ihr wart Sie waren
+Sub. Präteritum: ich wäre du wärest er wäre wir wären ihr wäret Sie wären
+Imperativs: sei! seid!
+Partizip I: seiend
+Partizip II: gewesen
+####
+zu haben
+Aux: hat
+Kontext: Zeit
+Note: Hilfsverb: bildet Perfekt der meisten Verben.
+Präsens: ich habe du hast er hat wir haben ihr habt Sie haben
+Ind. Präteritum: ich hatte du hattest er hatte wir hatten ihr hattet Sie hatten
+Sub. Präteritum: ich hätte du hättest er hätte wir hätten ihr hättet Sie hätten
+Imperativs: hab! habt!
+Partizip I: habend
+Partizip II: gehabt
+####
+zu werden
+Aux: ist
+Kontext: besser
+Note: Hilfsverb: bildet Futur I, Konjunktiv II (würde+Inf.) und Passiv.
+Präsens: ich werde du wirst er wird wir werden ihr werdet Sie werden
+Ind. Präteritum: ich wurde du wurdest er wurde wir wurden ihr wurdet Sie wurden
+Sub. Präteritum: ich würde du würdest er würde wir würden ihr würdet Sie würden
+Imperativs: werd! werdet!
+Partizip I: werdend
+Partizip II: geworden
+####
+zu wollen
+Aux: hat
+Kontext: das
+Note: Modalverb. Konjunktiv II = Präteritum (wollte). Perfekt mit Infinitiversatz: 'ich habe es machen wollen'.
+Präsens: ich will du willst er will wir wollen ihr wollt Sie wollen
+Ind. Präteritum: ich wollte du wolltest er wollte wir wollten ihr wolltet Sie wollten
+Sub. Präteritum: ich wollte du wolltest er wollte wir wollten ihr wolltet Sie wollten
+Imperativs:
+Partizip I: wollend
+Partizip II: gewollt
+####
+zu dürfen
+Aux: hat
+Kontext: alles
+Note: The first person singular is “ich darf”. For subjunctive, only “dürfte” is possible (“würde dürfen” does not exist). In the past, “durfte” is usually preferred. When used with another infinitive, past participle changes to the infinitive, e.g. “ich habe es machen dürfen”.
 Präsens: ich darf du darfst er darf wir dürfen ihr dürft Sie dürfen
 Ind. Präteritum: ich durfte du durftest er durfte wir durften ihr durftet Sie durften
 Sub. Präteritum: ich dürfte du dürftest er dürfte wir dürften ihr dürftet Sie dürften
 Imperativs:
 Partizip I: dürfend
-Partizip II: dürfen,
-#### zu empfehlen
-Note: This verb doesn’t follow the conjugation of “fehlen”, which is completely regular.
-Präsens: ich empfehle du empfiehlst er empfiehlt wir empfehlen ihr empfehlt Sie empfehlen
-Ind. Präteritum: ich empfahl du empfahlst er empfahl wir empfahlen ihr empfahlt Sie empfahlen
-Sub. Präteritum: ich empföhle du empföhlst er empföhle wir empföhlen ihr empföhlt Sie empföhlen
-Imperativs: empfiehl! empfehlt!
-Partizip I: empfehlend
-Partizip II: empfohlen
-#### zu essen
-Note:
-Präsens: ich esse du isst er isst wir essen ihr esst Sie essen
-Ind. Präteritum: ich aß du aßt er aß wir aßen ihr aßt Sie aßen
-Sub. Präteritum: ich äße du äßest er äße wir äßen ihr äßet Sie äßen
-Imperativs: iss! esst!
-Partizip I: essend
-Partizip II: gegessen
-#### zu fahren
-Note: In the sense of movement, the auxiliary verb is “sein”. Fahren can also mean “to drive a vehicle”, in which case the auxiliary verb is “haben”, e.g. “er hat den Wagen nach Berlin gefahren”.
-Präsens: ich fahre du fährst er fährt wir fahren ihr fahrt Sie fahren
-Ind. Präteritum: ich fuhr du fuhrst er fuhr wir fuhren ihr fuhrt Sie fuhren
-Sub. Präteritum: ich führe du führst er führe wir führen ihr führt Sie führen
-Imperativs: fahr, fahrt!
-Partizip I: fahrend
-Partizip II: gefahren
-#### zu fallen
-Note:
-Präsens: ich falle du fällst er fällt wir fallen ihr fallt Sie fallen
-Ind. Präteritum: ich fiel du fielst er fiel wir fielen ihr fielt Sie fielen
-Sub. Präteritum: ich fiele du fielest er fiele wir fielen ihr fielet Sie fielen
-Imperativs: fall, fallt!
-Partizip I: fallend
-Partizip II: gefallen
-#### zu fangen
-Note:
-Präsens: ich fange du fängst er fängt wir fangen ihr fangt Sie fangen
-Ind. Präteritum: ich fing du fingst er fing wir fingen ihr fingt Sie fingen
-Sub. Präteritum: ich finge du fingest er finge wir fingen ihr finget Sie fingen
-Imperativs: fang, fangt!
-Partizip I: fangend
-Partizip II: gefangen
-#### zu finden
-Note:
-Präsens: ich finde du findest er findet wir finden ihr findet Sie finden
-Ind. Präteritum: ich fand du fandst er fand wir fanden ihr fandet Sie fanden
-Sub. Präteritum: ich fände du fändest er fände wir fänden ihr fändet Sie fänden
-Imperativs: find, findet!
-Partizip I: findend
-Partizip II: gefunden
-#### zu fliegen
-Note: In the sense of movement, the auxiliary verb is “sein”. Fliegen can also mean “to fly a plane”, in which case the auxiliary verb is “haben”, e.g. “der Pilot hat das Flugzeug geflogen”.
-Präsens: ich fliege du fliegst er fliegt wir fliegen ihr fliegt Sie fliegen
-Ind. Präteritum: ich flog du flogst er flog wir flogen ihr flogt Sie flogen
-Sub. Präteritum: ich flöge du flögest er flöge wir flögen ihr flöget Sie flögen
-Imperativs: flieg, fliegt!
-Partizip I: fliegend
-Partizip II: geflogen
-#### zu fliehen
-Note:
-Präsens: ich fliehe du fliehst er flieht wir fliehen ihr flieht Sie fliehen
-Ind. Präteritum: ich floh du flohst er floh wir flohen ihr floht Sie flohen
-Sub. Präteritum: ich flöhe du flöhst er flöhe wir flöhen ihr flöht Sie flöhen
-Imperativs: flieh, flieht!
-Partizip I: fliehend
-Partizip II: geflohen
-#### zu fressen
-Note:
-Präsens: ich fresse du frisst er frisst wir fressen ihr fresst Sie fressen
-Ind. Präteritum: ich fraß du fraßt er fraß wir fraßen ihr fraßt Sie fraßen
-Sub. Präteritum: ich fräße du fräßest er fräße wir fräßen ihr fräßet Sie fräßen
-Imperativs: friss! fresst!
-Partizip I: fressend
-Partizip II: gefressen
-#### zu frieren
-Note:
-Präsens: ich friere du frierst er friert wir frieren ihr friert Sie frieren
-Ind. Präteritum: ich fror du frorst er fror wir froren ihr frort Sie froren
-Sub. Präteritum: ich fröre du frörst er fröre wir frören ihr frört Sie frören
-Imperativs: frier, friert!
-Partizip I: frierend
-Partizip II: gefroren
-#### zu geben
-Note:
-Präsens: ich gebe du gibst er gibt wir geben ihr gebt Sie geben
-Ind. Präteritum: ich gab du gabst er gab wir gaben ihr gabt Sie gaben
-Sub. Präteritum: ich gäbe du gäbst er gäbe wir gäben ihr gäbt Sie gäben
-Imperativs: gib! gebt!
-Partizip I: gebend
-Partizip II: gegeben
-#### zu gedeihen
-Note:
-Präsens: ich gedeihe du gedeihst er gedeiht wir gedeihen ihr gedeiht Sie gedeihen
-Ind. Präteritum: ich gedieh du gediehst er gedieh wir gediehen ihr gedieht Sie gediehen
-Sub. Präteritum: ich gediehe du gediehest er gediehe wir gediehen ihr gediehet Sie gediehen
-Imperativs: gedeih, gedeiht!
-Partizip I: gedeihend
-Partizip II: gediehen
-#### zu gehen
-Note: For subjunctive, both “ginge” and “würde gehen” are common.
-Präsens: ich gehe du gehst er geht wir gehen ihr geht Sie gehen
-Ind. Präteritum: ich ging du gingst er ging wir gingen ihr gingt Sie gingen
-Sub. Präteritum: ich ginge du gingest er ginge wir gingen ihr ginget Sie gingen
-Imperativs: geh, geht!
-Partizip I: gehend
-Partizip II: gegangen
-#### zu gelten
-Note:
-Präsens: ich gelte du giltst er gilt wir gelten ihr geltet Sie gelten
-Ind. Präteritum: ich galt du galtst er galt wir galten ihr galtet Sie galten
-Sub. Präteritum: ich gölte du göltest er gölte wir gölten ihr göltet Sie gölten
-Imperativs: gilt! geltet!
-Partizip I: geltend
-Partizip II: gegolten
-#### zu geschehen
-Note: Only the third person exists.
-Präsens: ich – du – er geschieht wir – ihr – Sie geschehen
-Ind. Präteritum: ich – du – er geschah wir – ihr – Sie geschahen
-Sub. Präteritum: ich – du – er geschähe wir – ihr – Sie geschähen
-Imperativs:
-Partizip I: geschehend
-Partizip II: geschehen
-#### zu gewinnen
-Note:
-Präsens: ich gewinne du gewinnst er gewinnt wir gewinnen ihr gewinnt Sie gewinnen
-Ind. Präteritum: ich gewann du gewannst er gewann wir gewannen ihr gewannt Sie gewannen
-Sub. Präteritum: ich gewönne du gewönnst er gewönne wir gewönnen ihr gewönnt Sie gewönnen
-Imperativs: gewinn, gewinnt!
-Partizip I: gewinnend
-Partizip II: gewonnen
-#### zu gleichen
-Note:
-Präsens: ich gleiche du gleichst er gleicht wir gleichen ihr gleicht Sie gleichen
-Ind. Präteritum: ich glich du glichst er glich wir glichen ihr glicht Sie glichen
-Sub. Präteritum: ich gliche du glichest er gliche wir glichen ihr glichet Sie glichen
-Imperativs: gleich, gleicht!
-Partizip I: gleichend
-Partizip II: geglichen
-#### zu gleiten
-Note:
-Präsens: ich gleite du gleitest er gleitet wir gleiten ihr gleitet Sie gleiten
-Ind. Präteritum: ich glitt du glittst er glitt wir glitten ihr glittet Sie glitten
-Sub. Präteritum: ich glitte du glittest er glitte wir glitten ihr glittet Sie glitten
-Imperativs: gleit, gleitet!
-Partizip I: gleitend
-Partizip II: geglitten
-#### zu graben
-Note:
-Präsens: ich grabe du gräbst er gräbt wir graben ihr grabt Sie graben
-Ind. Präteritum: ich grub du grubst er grub wir gruben ihr grubt Sie gruben
-Sub. Präteritum: ich grübe du grübst er grübe wir grüben ihr grübt Sie grüben
-Imperativs: grab, grabt!
-Partizip I: grabend
-Partizip II: gegraben
-#### zu greifen
-Note:
-Präsens: ich greife du greifst er greift wir greifen ihr greift Sie greifen
-Ind. Präteritum: ich griff du griffst er griff wir griffen ihr grifft Sie griffen
-Sub. Präteritum: ich griffe du griffest er griffe wir griffen ihr griffet Sie griffen
-Imperativs: greif, greift!
-Partizip I: greifend
-Partizip II: gegriffen
-#### zu halten
-Note:
-Präsens: ich halte du hältst er hält wir halten ihr haltet Sie halten
-Ind. Präteritum: ich hielt du hieltst er hielt wir hielten ihr hieltet Sie hielten
-Sub. Präteritum: ich hielte du hieltest er hielte wir hielten ihr hieltet Sie hielten
-Imperativs: halt, haltet!
-Partizip I: haltend
-Partizip II: gehalten
-#### zu heben
-Note:
-Präsens: ich hebe du hebst er hebt wir heben ihr hebt Sie heben
-Ind. Präteritum: ich hub du hubst er hub wir huben ihr hubt Sie huben
-Sub. Präteritum: ich hübe du hübst er hübe wir hüben ihr hübt Sie hüben
-Imperativs: heb, hebt!
-Partizip I: hebend
-Partizip II: gehoben
-#### zu helfen
-Note:
-Präsens: ich helfe du hilfst er hilft wir helfen ihr helft Sie helfen
-Ind. Präteritum: ich half du halfst er half wir halfen ihr halft Sie halfen
-Sub. Präteritum: ich hülfe du hülfst er hülfe wir hülfen ihr hülft Sie hülfen
-Imperativs: hilf! helft!
-Partizip I: helfend
-Partizip II: geholfen
-#### zu kennen
-Note:
-Präsens: ich kenne du kennst er kennt wir kennen ihr kennt Sie kennen
-Ind. Präteritum: ich kannte du kanntest er kannte wir kannten ihr kanntet Sie kannten
-Sub. Präteritum: ich kennte du kenntest er kennte wir kennten ihr kenntet Sie kennten
-Imperativs: kenn, kennt!
-Partizip I: kennend
-Partizip II: gekannt
-#### zu klingen
-Note:
-Präsens: ich klinge du klingst er klingt wir klingen ihr klingt Sie klingen
-Ind. Präteritum: ich klang du klangst er klang wir klangen ihr klangt Sie klangen
-Sub. Präteritum: ich klänge du klängest er klänge wir klängen ihr klänget Sie klängen
-Imperativs: kling, klingt!
-Partizip I: klingend
-Partizip II: geklungen
-#### zu kommen
-Note: For subjunctive, both “käme” and “würde kommen” are common. Notice also that “bekommen” has “haben” as auxiliary verb, although it is derived from “kommen”.
-Präsens: ich komme du kommst er kommt wir kommen ihr kommt Sie kommen
-Ind. Präteritum: ich kam du kamst er kam wir kamen ihr kamt Sie kamen
-Sub. Präteritum: ich käme du kämst er käme wir kämen ihr kämt Sie kämen
-Imperativs: komm, kommt!
-Partizip I: kommend
-Partizip II: gekommen
-#### zu können
-Note: The first person singular is “ich kann”. For subjunctive, only “könnte” is possible (“würde können” does not exist). In the past, “konnte” is usually preferred. When used with another infinitive, past participle changes to the infinitive, e.g. “ich habe es machen können”.
-Präsens: ich kann du kannst er kann wir können ihr könnt Sie können
-Ind. Präteritum: ich konnte du konntest er konnte wir konnten ihr konntet Sie konnten
-Sub. Präteritum: ich könnte du könntest er könnte wir könnten ihr könntet Sie könnten
-Imperativs:
-Partizip I: könnend
-Partizip II: können,
-#### zu kriechen
-Note:
-Präsens: ich krieche du kriechst er kriecht wir kriechen ihr kriecht Sie kriechen
-Ind. Präteritum: ich kroch du krochst er kroch wir krochen ihr krocht Sie krochen
-Sub. Präteritum: ich kröche du kröchst er kröche wir kröchen ihr kröcht Sie kröchen
-Imperativs: kriech, kriecht!
-Partizip I: kriechend
-Partizip II: gekrochen
-#### zu lassen
-Note: For subjunctive, both “ließe” and “würde lassen” are common.
-Präsens: ich lasse du lässt er lässt wir lassen ihr lasst Sie lassen
-Ind. Präteritum: ich ließ du ließest er ließ wir ließen ihr ließt Sie ließen
-Sub. Präteritum: ich ließe du ließest er ließe wir ließen ihr ließet Sie ließen
-Imperativs: lass, lasst!
-Partizip I: lassend
-Partizip II: gelassen,
-#### zu laufen
-Note:
-Präsens: ich laufe du läufst er läuft wir laufen ihr lauft Sie laufen
-Ind. Präteritum: ich lief du liefst er lief wir liefen ihr lieft Sie liefen
-Sub. Präteritum: ich liefe du liefest er liefe wir liefen ihr liefet Sie liefen
-Imperativs: lauf, lauft!
-Partizip I: laufend
-Partizip II: gelaufen
-#### zu leiden
-Note:
-Präsens: ich leide du leidest er leidet wir leiden ihr leidet Sie leiden
-Ind. Präteritum: ich litt du littst er litt wir litten ihr littet Sie litten
-Sub. Präteritum: ich litte du littest er litte wir litten ihr littet Sie litten
-Imperativs: leide! leidet!
-Partizip I: leidend
-Partizip II: gelitten
-#### zu leihen
-Note:
-Präsens: ich leihe du leihst er leiht wir leihen ihr leiht Sie leihen
-Ind. Präteritum: ich lieh du liehst er lieh wir liehen ihr lieht Sie liehen
-Sub. Präteritum: ich liehe du liehest er liehe wir liehen ihr liehet Sie liehen
-Imperativs: leih, leiht!
-Partizip I: leihend
-Partizip II: geliehen
-#### zu lügen
-Note:
-Präsens: ich lüge du lügst er lügt wir lügen ihr lügt Sie lügen
-Ind. Präteritum: ich log du logst er log wir logen ihr logt Sie logen
-Sub. Präteritum: ich löge du lögst er löge wir lögen ihr lögt Sie lögen
-Imperativs: lüg, lügt!
-Partizip I: lügend
-Partizip II: gelogen
-#### zu messen
-Note:
-Präsens: ich messe du misst er misst wir messen ihr messt Sie messen
-Ind. Präteritum: ich maß du maßest er maß wir maßen ihr maßt Sie maßen
-Sub. Präteritum: ich mäße du mäßest er mäße wir mäßen ihr mäßet Sie mäßen
-Imperativs: miss! messt!
-Partizip I: messend
-Partizip II: gemessen
-#### zu mögen
+Partizip II: dürfen
+####
+zu mögen
+Aux: hat
+Kontext: das
 Note: The first person singular is “ich mag”. The subjunctive acts as a full modal verb, meaning “would like to”, e.g. “ich möchte ihn treffen” (I would like to meet him).
 Präsens: ich mag du magst er mag wir mögen ihr mögt Sie mögen
 Ind. Präteritum: ich mochte du mochtest er mochte wir mochten ihr mochtet Sie mochten
 Sub. Präteritum: ich möchte du möchtest er möchte wir möchten ihr möchtet Sie möchten
 Imperativs:
 Partizip I: mögend
-Partizip II: mögen,
-#### zu müssen
+Partizip II: mögen
+####
+zu müssen
+Aux: hat
+Kontext: das
 Note: The first person singular is “ich muss”. For subjunctive, only “müsste” is possible (“würde müssen” does not exist). In the past, “musste” is usually preferred. When used with another infinitive, past participle changes to the infinitive, e.g. “ich habe es machen müssen”.
 Präsens: ich muss du musst er muss wir müssen ihr müsst Sie müssen
 Ind. Präteritum: ich musste du musstest er musste wir mussten ihr musstet Sie mussten
 Sub. Präteritum: ich müsste du müsstest er müsste wir müssten ihr müsstet Sie müssten
 Imperativs:
 Partizip I: müssend
-Partizip II: müssen,
-#### zu nehmen
-Note:
-Präsens: ich nehme du nimmst er nimmt wir nehmen ihr nehmt Sie nehmen
-Ind. Präteritum: ich nahm du nahmst er nahm wir nahmen ihr nahmt Sie nahmen
-Sub. Präteritum: ich nähme du nähmst er nähme wir nähmen ihr nähmt Sie nähmen
-Imperativs: nimm! nehmt!
-Partizip I: nehmend
-Partizip II: genommen
-#### zu nennen
-Note:
-Präsens: ich nenne du nennst er nennt wir nennen ihr nennt Sie nennen
-Ind. Präteritum: ich nannte du nanntest er nannte wir nannten ihr nanntet Sie nannten
-Sub. Präteritum: ich nennte du nenntest er nennte wir nennten ihr nenntet Sie nennten
-Imperativs: nenn, nennt!
-Partizip I: nennend
-Partizip II: genannt
-#### zu pfeifen
-Note:
-Präsens: ich pfeife du pfeifst er pfeift wir pfeifen ihr pfeift Sie pfeifen
-Ind. Präteritum: ich pfiff du pfiffst er pfiff wir pfiffen ihr pfifft Sie pfiffen
-Sub. Präteritum: ich pfiffe du pfiffest er pfiffe wir pfiffen ihr pfiffet Sie pfiffen
-Imperativs: pfeif, pfeift!
-Partizip I: pfeifend
-Partizip II: gepfiffen
-#### zu reiben
-Note:
-Präsens: ich reibe du reibst er reibt wir reiben ihr reibt Sie reiben
-Ind. Präteritum: ich rieb du riebst er rieb wir rieben ihr riebt Sie rieben
-Sub. Präteritum: ich riebe du riebest er riebe wir rieben ihr riebet Sie rieben
-Imperativs: reib, reibt!
-Partizip I: reibend
-Partizip II: gerieben
-#### zu reiten
-Note: For most meanings both “haben” and “sein” as auxiliary verbs are possible, but for the meaning “to ride a horse”, “sein” is preferred (e.g. “er ist nach Berlin geritten”). If it is used to specify the ridden animal, the auxiliary verb is “haben”, e.g. “er hat ein Kamel geritten” (he rode a camel).
-Präsens: ich reite du reitest er reitet wir reiten ihr reitet Sie reiten
-Ind. Präteritum: ich ritt du rittst er ritt wir ritten ihr rittet Sie ritten
-Sub. Präteritum: ich ritte du rittest er ritte wir ritten ihr rittet Sie ritten
-Imperativs: reit, reitet!
-Partizip I: reitend
-Partizip II: geritten
-#### zu rennen
-Note:
-Präsens: ich renne du rennst er rennt wir rennen ihr rennt Sie rennen
-Ind. Präteritum: ich rannte du ranntest er rannte wir rannten ihr ranntet Sie rannten
-Sub. Präteritum: ich rennte du renntest er rennte wir rennten ihr renntet Sie rennten
-Imperativs: renn, rennt!
-Partizip I: rennend
-Partizip II: gerannt
-#### zu riechen
-Note:
-Präsens: ich rieche du riechst er riecht wir riechen ihr riecht Sie riechen
-Ind. Präteritum: ich roch du rochst er roch wir rochen ihr rocht Sie rochen
-Sub. Präteritum: ich röche du röchst er röche wir röchen ihr röcht Sie röchen
-Imperativs: riech, riecht!
-Partizip I: riechend
-Partizip II: gerochen
-#### zu rufen
-Note:
-Präsens: ich rufe du rufst er ruft wir rufen ihr ruft Sie rufen
-Ind. Präteritum: ich rief du riefst er rief wir riefen ihr rieft Sie riefen
-Sub. Präteritum: ich riefe du riefest er riefe wir riefen ihr riefet Sie riefen
-Imperativs: ruf, ruft!
-Partizip I: rufend
-Partizip II: gerufen
-#### zu scheiden
-Note:
-Präsens: ich scheide du scheidest er scheidet wir scheiden ihr scheidet Sie scheiden
-Ind. Präteritum: ich schied du schiedst er schied wir schieden ihr schiedet Sie schieden
-Sub. Präteritum: ich schiede du schiedest er schiede wir schieden ihr schiedet Sie schieden
-Imperativs: scheid, scheidet!
-Partizip I: scheidend
-Partizip II: geschieden
-#### zu scheinen
-Note:
-Präsens: ich scheine du scheinst er scheint wir scheinen ihr scheint Sie scheinen
-Ind. Präteritum: ich schien du schienst er schien wir schienen ihr schient Sie schienen
-Sub. Präteritum: ich schiene du schienest er schiene wir schienen ihr schienet Sie schienen
-Imperativs: schein, scheint!
-Partizip I: scheinend
-Partizip II: geschienen
-#### zu schieben
-Note:
-Präsens: ich schiebe du schiebst er schiebt wir schieben ihr schiebt Sie schieben
-Ind. Präteritum: ich schob du schobst er schob wir schoben ihr schobt Sie schoben
-Sub. Präteritum: ich schöbe du schöbst er schöbe wir schöben ihr schöbt Sie schöben
-Imperativs: schieb, schiebt!
-Partizip I: schiebend
-Partizip II: geschoben
-#### zu schlafen
-Note:
-Präsens: ich schlafe du schläfst er schläft wir schlafen ihr schlaft Sie schlafen
-Ind. Präteritum: ich schlief du schliefst er schlief wir schliefen ihr schlieft Sie schliefen
-Sub. Präteritum: ich schliefe du schliefest er schliefe wir schliefen ihr schliefet Sie schliefen
-Imperativs: schlaf, schlaft!
-Partizip I: schlafend
-Partizip II: geschlafen
-#### zu schlagen
-Note:
-Präsens: ich schlage du schlägst er schlägt wir schlagen ihr schlagt Sie schlagen
-Ind. Präteritum: ich schlug du schlugst er schlug wir schlugen ihr schlugt Sie schlugen
-Sub. Präteritum: ich schlüge du schlügest er schlüge wir schlügen ihr schlüget Sie schlügen
-Imperativs: schlag, schlagt!
-Partizip I: schlagend
-Partizip II: geschlagen
-#### zu schneiden
-Note:
-Präsens: ich schneide du schneidest er schneidet wir schneiden ihr schneidet Sie schneiden
-Ind. Präteritum: ich schnitt du schnittst er schnitt wir schnitten ihr schnittet Sie schnitten
-Sub. Präteritum: ich schnitte du schnittest er schnitte wir schnitten ihr schnittet Sie schnitten
-Imperativs: schneid, schneidet!
-Partizip I: schneidend
-Partizip II: geschnitten
-#### zu schreiben
-Note:
-Präsens: ich schreibe du schreibst er schreibt wir schreiben ihr schreibt Sie schreiben
-Ind. Präteritum: ich schrieb du schriebst er schrieb wir schrieben ihr schriebt Sie schrieben
-Sub. Präteritum: ich schriebe du schriebest er schriebe wir schrieben ihr schriebet Sie schrieben
-Imperativs: schreib, schreibt!
-Partizip I: schreibend
-Partizip II: geschrieben
-#### zu schreien
-Note:
-Präsens: ich schreie du schreist er schreit wir schreien ihr schreit Sie schreien
-Ind. Präteritum: ich schrie du schriest er schrie wir schrien ihr schriet Sie schrien
-Ind. Präteritum: ich schrie du schriest er schrie wir schrien ihr schriet Sie schrien
-Imperativs: schrei, schreit!
-Partizip I: schreiend
-Partizip II: geschrien
-#### zu schweigen
-Note:
-Präsens: ich schweige du schweigst er schweigt wir schweigen ihr schweigt Sie schweigen
-Ind. Präteritum: ich schwieg du schwiegst er schwieg wir schwiegen ihr schwiegt Sie schwiegen
-Sub. Präteritum: ich schwiege du schwiegest er schwiege wir schwiegen ihr schwieget Sie schwiegen
-Imperativs: schweig, schweigt!
-Partizip I: schweigend
-Partizip II: geschwiegen
-#### zu schwimmen
-Note: When the verb signifies movement, the auxiliary verb is “sein”, e.g. “er ist zur Insel geschwommen” (he swam to the island). When it means just the activity, both “haben” and “sein” are possible, “haben” is preferred in the North of Germany, “sein” in the South.
-Präsens: ich schwimme du schwimmst er schwimmt wir schwimmen ihr schwimmt Sie schwimmen
-Ind. Präteritum: ich schwamm du schwammst er schwamm wir schwammen ihr schwammt Sie schwammen
-Sub. Präteritum: ich schwömme du schwömmst er schwömme wir schwömmen ihr schwömmt Sie schwömmen
-Imperativs: schwimm, schwimmt!
-Partizip I: schwimmend
-Partizip II: geschwommen
-#### zu schwingen
-Note:
-Präsens: ich schwinge du schwingst er schwingt wir schwingen ihr schwingt Sie schwingen
-Ind. Präteritum: ich schwang du schwangst er schwang wir schwangen ihr schwangt Sie schwangen
-Sub. Präteritum: ich schwänge du schwängest er schwänge wir schwängen ihr schwänget Sie schwängen
-Imperativs: schwing, schwingt!
-Partizip I: schwingend
-Partizip II: geschwungen
-#### zu schwören
-Note:
-Präsens: ich schwöre du schwörst er schwört wir schwören ihr schwört Sie schwören
-Ind. Präteritum: ich schwur du schwurst er schwur wir schwuren ihr schwurt Sie schwuren
-Sub. Präteritum: ich schwüre du schwürst er schwüre wir schwüren ihr schwürt Sie schwüren
-Imperativs: schwör, schwört!
-Partizip I: schwörend
-Partizip II: geschworen
-#### zu sehen
-Note:
+Partizip II: müssen/gemusst
+####
+zu können
+Aux: hat
+Kontext: alles
+Note: The first person singular is “ich kann”. For subjunctive, only “könnte” is possible (“würde können” does not exist). In the past, “konnte” is usually preferred. When used with another infinitive, past participle changes to the infinitive, e.g. “ich habe es machen können”.
+Präsens: ich kann du kannst er kann wir können ihr könnt Sie können
+Ind. Präteritum: ich konnte du konntest er konnte wir konnten ihr konntet Sie konnten
+Sub. Präteritum: ich könnte du könntest er könnte wir könnten ihr könntet Sie könnten
+Imperativs:
+Partizip I: könnend
+Partizip II: können
+####
+zu sollen
+Aux: hat
+Kontext: das
+Note: The first person singular is “ich soll”. For subjunctive, only “sollte” is possible (“würde sollen” does not exist). In the past, “sollte” is usually preferred. When used with another infinitive, past participle changes to the infinitive, e.g. “ich habe es machen sollen”.
+Präsens: ich soll du sollst er soll wir sollen ihr sollt Sie sollen
+Ind. Präteritum: ich sollte du solltest er sollte wir sollten ihr solltet Sie sollten
+Imperativs:
+Partizip I: sollend
+Partizip II: sollen
+####
+zu gehen
+Aux: ist
+Kontext: nach Hause
+Note: Sonderform: ging, gegangen (suppletive Stammform). For subjunctive, both “ginge” and “würde gehen” are common.
+Präsens: ich gehe du gehst er geht wir gehen ihr geht Sie gehen
+Ind. Präteritum: ich ging du gingst er ging wir gingen ihr gingt Sie gingen
+Sub. Präteritum: ich ginge du gingest er ginge wir gingen ihr ginget Sie gingen
+Imperativs: geh, geht!
+Partizip I: gehend
+Partizip II: gegangen
+####
+zu kommen
+Aux: ist
+Kontext: nach Hause
+Note: Ablaut o→a→o. Wie bekommen. For subjunctive, both “käme” and “würde kommen” are common. Notice also that “bekommen” has “haben” as auxiliary verb, although it is derived from “kommen”.
+Präsens: ich komme du kommst er kommt wir kommen ihr kommt Sie kommen
+Ind. Präteritum: ich kam du kamst er kam wir kamen ihr kamt Sie kamen
+Sub. Präteritum: ich käme du kämst er käme wir kämen ihr kämt Sie kämen
+Imperativs: komm, kommt!
+Partizip I: kommend
+Partizip II: gekommen
+####
+zu geben
+Aux: hat
+Kontext: ihm das
+Note: Ablaut e→a→e: essen, fressen, messen, sehen, treten.
+Präsens: ich gebe du gibst er gibt wir geben ihr gebt Sie geben
+Ind. Präteritum: ich gab du gabst er gab wir gaben ihr gabt Sie gaben
+Sub. Präteritum: ich gäbe du gäbst er gäbe wir gäben ihr gäbt Sie gäben
+Imperativs: gib! gebt!
+Partizip I: gebend
+Partizip II: gegeben
+####
+zu sehen
+Aux: hat
+Kontext: alles
+Note: Ablaut e→a→e: essen, fressen, geben, messen, treten.
 Präsens: ich sehe du siehst er sieht wir sehen ihr seht Sie sehen
 Ind. Präteritum: ich sah du sahst er sah wir sahen ihr saht Sie sahen
 Sub. Präteritum: ich sähe du sähst er sähe wir sähen ihr säht Sie sähen
 Imperativs: sieh, seht!
 Partizip I: sehend
-Partizip II: gesehen,
-#### zu senden
-Note: This conjugation is used when “senden” means “to send something physically”, such as a package or a letter. It can also mean “to broadcast or send electronically”, but in this sense it is regular, e.g. “ich habe ihm eine E-Mail gesendet” (I have sent him an e-mail).
-Präsens: ich sende du sendest er sendet wir senden ihr sendet Sie senden
-Ind. Präteritum: ich sandte du sandtest er sandte wir sandten ihr sandtet Sie sandten
-Sub. Präteritum: ich sendete du sendetest er sendete wir sendeten ihr sendetet Sie sendeten
-Imperativs: send, sendet!
-Partizip I: sendend
-Partizip II: gesandt
-#### zu singen
-Note:
-Präsens: ich singe du singst er singt wir singen ihr singt Sie singen
-Ind. Präteritum: ich sang du sangst er sang wir sangen ihr sangt Sie sangen
-Sub. Präteritum: ich sänge du sängest er sänge wir sängen ihr sänget Sie sängen
-Imperativs: sing, singt!
-Partizip I: singend
-Partizip II: gesungen
-#### zu sinken
-Note:
-Präsens: ich sinke du sinkst er sinkt wir sinken ihr sinkt Sie sinken
-Ind. Präteritum: ich sank du sankst er sank wir sanken ihr sankt Sie sanken
-Sub. Präteritum: ich sänke du sänkst er sänke wir sänken ihr sänkt Sie sänken
-Imperativs: sink, sinkt!
-Partizip I: sinkend
-Partizip II: gesunken
-#### zu sitzen
-Note: The auxiliary verb “sein” is used in the South of Germany, “haben” is used in the North of Germany.
-Präsens: ich sitze du sitzt er sitzt wir sitzen ihr sitzt Sie sitzen
-Ind. Präteritum: ich saß du saßest er saß wir saßen ihr saßt Sie saßen
-Sub. Präteritum: ich säße du säßest er säße wir säßen ihr säßt Sie säßen
-Imperativs: sitz! sitzt!
-Partizip I: sitzend
-Partizip II: gesessen
-#### zu sollen
-Note: The first person singular is “ich soll”. For subjunctive, only “sollte” is possible (“würde sollen” does not exist). In the past, “sollte” is usually preferred. When used with another infinitive, past participle changes to the infinitive, e.g. “ich habe es machen sollen”.
-Präsens: ich soll du sollst er soll wir sollen ihr sollt Sie sollen
-Ind. Präteritum: ich sollte du solltest er sollte wir sollten ihr solltet Sie sollten
-Ind. Präteritum: ich sollte du solltest er sollte wir sollten ihr solltet Sie sollten
-Imperativs:
-Partizip I: sollend
-Partizip II: sollen,
-#### zu sprechen
-Note:
-Präsens: ich spreche du sprichst er spricht wir sprechen ihr sprecht Sie sprechen
-Ind. Präteritum: ich sprach du sprachst er sprach wir sprachen ihr spracht Sie sprachen
-Sub. Präteritum: ich spräche du sprächst er spräche wir sprächen ihr sprächt Sie sprächen
-Imperativs: sprich! sprecht!
-Partizip I: sprechend
-Partizip II: gesprochen
-#### zu springen
-Note:
-Präsens: ich springe du springst er springt wir springen ihr springt Sie springen
-Ind. Präteritum: ich sprang du sprangst er sprang wir sprangen ihr sprangt Sie sprangen
-Sub. Präteritum: ich spränge du sprängest er spränge wir sprängen ihr spränget Sie sprängen
-Imperativs: spring, springt!
-Partizip I: springend
-Partizip II: gesprungen
-#### zu stechen
-Note:
-Präsens: ich steche du stichst er sticht wir stechen ihr stecht Sie stechen
-Ind. Präteritum: ich stach du stachst er stach wir stachen ihr stacht Sie stachen
-Sub. Präteritum: ich stäche du stächst er stäche wir stächen ihr stächt Sie stächen
-Imperativs: stich! stecht!
-Partizip I: stechend
-Partizip II: gestochen
-#### zu stehen
-Note: The auxiliary verb “sein” is used in the South of Germany, “haben” is used in the North of Germany.
+Partizip II: gesehen
+####
+zu lassen
+Aux: hat
+Kontext: es
+Note: Ablaut a→ie→a: blasen, braten, fallen, halten, schlafen. For subjunctive, both “ließe” and “würde lassen” are common.
+Präsens: ich lasse du lässt er lässt wir lassen ihr lasst Sie lassen
+Ind. Präteritum: ich ließ du ließest er ließ wir ließen ihr ließt Sie ließen
+Sub. Präteritum: ich ließe du ließest er ließe wir ließen ihr ließet Sie ließen
+Imperativs: lass, lasst!
+Partizip I: lassend
+Partizip II: gelassen
+####
+zu stehen
+Aux: hat
+Kontext: hier
+Note: Sonderform: stand, gestanden. The auxiliary verb “sein” is used in the South of Germany, “haben” is used in the North of Germany.
 Präsens: ich stehe du stehst er steht wir stehen ihr steht Sie stehen
 Ind. Präteritum: ich stand du standst er stand wir standen ihr standet Sie standen
 Sub. Präteritum: ich stünde du stündest er stünde wir stünden ihr stündet Sie stünden
 Imperativs: steh, steht!
 Partizip I: stehend
 Partizip II: gestanden
-#### zu stehlen
-Note:
-Präsens: ich stehle du stiehlst er stiehlt wir stehlen ihr stehlt Sie stehlen
-Ind. Präteritum: ich stahl du stahlst er stahl wir stahlen ihr stahlt Sie stahlen
-Sub. Präteritum: ich stöhle du stöhlst er stöhle wir stöhlen ihr stöhlt Sie stöhlen
-Imperativs: stiehl! stehlt!
-Partizip I: stehlend
-Partizip II: gestohlen
-#### zu steigen
-Note:
-Präsens: ich steige du steigst er steigt wir steigen ihr steigt Sie steigen
-Ind. Präteritum: ich stieg du stiegst er stieg wir stiegen ihr stiegt Sie stiegen
-Sub. Präteritum: ich stiege du stiegest er stiege wir stiegen ihr stieget Sie stiegen
-Imperativs: steig, steigt!
-Partizip I: steigend
-Partizip II: gestiegen
-#### zu sterben
-Note:
-Präsens: ich sterbe du stirbst er stirbt wir sterben ihr sterbt Sie sterben
-Ind. Präteritum: ich starb du starbst er starb wir starben ihr starbt Sie starben
-Sub. Präteritum: ich stürbe du stürbst er stürbe wir stürben ihr stürbt Sie stürben
-Imperativs: stirb! sterbt!
-Partizip I: sterbend
-Partizip II: gestorben
-#### zu stinken
-Note:
-Präsens: ich stinke du stinkst er stinkt wir stinken ihr stinkt Sie stinken
-Ind. Präteritum: ich stank du stankst er stank wir stanken ihr stankt Sie stanken
-Sub. Präteritum: ich stänke du stänkst er stänke wir stänken ihr stänkt Sie stänken
-Imperativs: stink, stinkt!
-Partizip I: stinkend
-Partizip II: gestunken
-#### zu streichen
-Note: In the sense of “stroking” (without a direct object) the auxiliary verb is “sein”, e.g. “er ist ihr übers Haar gestrichen”. Otherwise, it is usually “haben”.
-Präsens: ich streiche du streichst er streicht wir streichen ihr streicht Sie streichen
-Ind. Präteritum: ich strich du strichst er strich wir strichen ihr stricht Sie strichen
-Sub. Präteritum: ich striche du strichest er striche wir strichen ihr strichet Sie strichen
-Imperativs: streich, streicht!
-Partizip I: streichend
-Partizip II: gestrichen
-#### zu streiten
-Note:
-Präsens: ich streite du streitest er streitet wir streiten ihr streitet Sie streiten
-Ind. Präteritum: ich stritt du strittst er stritt wir stritten ihr strittet Sie stritten
-Sub. Präteritum: ich stritte du strittest er stritte wir stritten ihr strittet Sie stritten
-Imperativs: streit, streitet!
-Partizip I: streitend
-Partizip II: gestritten
-#### zu tragen
-Note:
-Präsens: ich trage du trägst er trägt wir tragen ihr tragt Sie tragen
-Ind. Präteritum: ich trug du trugst er trug wir trugen ihr trugt Sie trugen
-Sub. Präteritum: ich trüge du trügest er trüge wir trügen ihr trüget Sie trügen
-Imperativs: trag, tragt!
-Partizip I: tragend
-Partizip II: getragen
-#### zu treffen
-Note:
-Präsens: ich treffe du triffst er trifft wir treffen ihr trefft Sie treffen
-Ind. Präteritum: ich traf du trafst er traf wir trafen ihr traft Sie trafen
-Sub. Präteritum: ich träfe du träfst er träfe wir träfen ihr träft Sie träfen
-Imperativs: triff! trefft!
-Partizip I: treffend
-Partizip II: getroffen
-#### zu treiben
-Note: The auxiliary verb is “haben” in all meanings apart from “being moved forward”, e.g. “das Eis ist auf dem Spiegel des Flusses getrieben” (the ice moved on the surface of the river).
-Präsens: ich treibe du treibst er treibt wir treiben ihr treibt Sie treiben
-Ind. Präteritum: ich trieb du triebst er trieb wir trieben ihr triebt Sie trieben
-Sub. Präteritum: ich triebe du triebest er triebe wir trieben ihr triebet Sie trieben
-Imperativs: treib, treibt!
-Partizip I: treibend
-Partizip II: getrieben
-#### zu treten
-Note: In the meaning “to step somewhere”, the auxiliary verb is “haben”, e.g. “beim Tanzen hat er seiner Partnerin auf den Fuß getreten” (he stepped on his partner’s foot while dancing”. In the meaning “to make a few steps”, the auxiliary verb is “sein”, e.g. “er ist zu uns getreten” (he approached us).
-Präsens: ich trete du trittst er tritt wir treten ihr tretet Sie treten
-Ind. Präteritum: ich trat du tratst er trat wir traten ihr tratet Sie traten
-Sub. Präteritum: ich träte du trätest er träte wir träten ihr trätet Sie träten
-Imperativs: tritt! tretet!
-Partizip I: tretend
-Partizip II: getreten
-#### zu trinken
-Note:
-Präsens: ich trinke du trinkst er trinkt wir trinken ihr trinkt Sie trinken
-Ind. Präteritum: ich trank du trankst er trank wir tranken ihr trankt Sie tranken
-Sub. Präteritum: ich tränke du tränkest er tränke wir tränken ihr tränket Sie tränken
-Imperativs: trink, trinkt!
-Partizip I: trinkend
-Partizip II: getrunken
-#### zu trügen
-Note: The subjunctive for “betrügen” (a more usual word for “to deceive”) is “betrüge”.
-Präsens: ich trüge du trügst er trügt wir trügen ihr trügt Sie trügen
-Ind. Präteritum: ich trog du trogst er trog wir trogen ihr trogt Sie trogen
-Sub. Präteritum: ich tröge du trögst er tröge wir trögen ihr trögt Sie trögen
-Imperativs: trüg, trügt!
-Partizip I: trügend
-Partizip II: getrogen
-#### zu verbergen
-Note:
-Präsens: ich verberge du verbirgst er verbirgt wir verbergen ihr verbergt Sie verbergen
-Ind. Präteritum: ich verbarg du verbargst er verbarg wir verbargen ihr verbargt Sie verbargen
-Sub. Präteritum: ich verbärge du verbärgst er verbärge wir verbärgen ihr verbärgt Sie verbärgen
-Imperativs: verbirg! verbergt!
-Partizip I: verbergend
-Partizip II: verborgen
-#### zu verderben
-Note:
-Präsens: ich verderbe du verdirbst er verdirbt wir verderben ihr verderbt Sie verderben
-Ind. Präteritum: ich verdarb du verdarbst er verdarb wir verdarben ihr verdarbt Sie verdarben
-Sub. Präteritum: ich verdürbe du verdürbst er verdürbe wir verdürben ihr verdürbt Sie verdürben
-Imperativs: verdirb! verderbt!
-Partizip I: verderbend
-Partizip II: verdorben
-#### zu verlieren
-Note:
-Präsens: ich verliere du verlierst er verliert wir verlieren ihr verliert Sie verlieren
-Ind. Präteritum: ich verlor du verlorst er verlor wir verloren ihr verlort Sie verloren
-Sub. Präteritum: ich verlöre du verlörst er verlöre wir verlören ihr verlört Sie verlören
-Imperativs: verlier, verliert!
-Partizip I: verlierend
-Partizip II: verloren
-#### zu vermeiden
-Note:
-Präsens: ich vermeide du vermeidest er vermeidet wir vermeiden ihr vermeidet Sie vermeiden
-Ind. Präteritum: ich vermied du vermiedst er vermied wir vermieden ihr vermiedet Sie vermieden
-Sub. Präteritum: ich vermiede du vermiedest er vermiede wir vermieden ihr vermiedet Sie vermieden
-Imperativs: vermeid, vermeidet!
-Partizip I: vermeidend
-Partizip II: vermieden
-#### zu verschwinden
-Note:
-Präsens: ich verschwinde du verschwindest er verschwindet wir verschwinden ihr verschwindet Sie verschwinden
-Ind. Präteritum: ich verschwand du verschwandst er verschwand wir verschwanden ihr verschwandet Sie verschwanden
-Sub. Präteritum: ich verschwände du verschwändest er verschwände wir verschwänden ihr verschwändet Sie verschwänden
-Imperativs: verschwind, verschwindet!
-Partizip I: verschwindend
-Partizip II: verschwunden
-#### zu verzeihen
-Note:
-Präsens: ich verzeihe du verzeihst er verzeiht wir verzeihen ihr verzeiht Sie verzeihen
-Ind. Präteritum: ich verzieh du verziehst er verzieh wir verziehen ihr verzieht Sie verziehen
-Sub. Präteritum: ich verziehe du verziehest er verziehe wir verziehen ihr verziehet Sie verziehen
-Imperativs: verzeih, verzeiht!
-Partizip I: verzeihend
-Partizip II: verziehen
-#### zu waschen
-Note:
-Präsens: ich wasche du wäschst er wäscht wir waschen ihr wascht Sie waschen
-Ind. Präteritum: ich wusch du wuschst er wusch wir wuschen ihr wuscht Sie wuschen
-Sub. Präteritum: ich wüsche du wüschst er wüsche wir wüschen ihr wüscht Sie wüschen
-Imperativs: wasch, wascht!
-Partizip I: waschend
-Partizip II: gewaschen
-#### zu wenden
-Note:
-Präsens: ich wende du wendest er wendet wir wenden ihr wendet Sie wenden
-Ind. Präteritum: ich wendete du wendetest er wendete wir wendeten ihr wendetet Sie wendeten
-Ind. Präteritum: ich wendete du wendetest er wendete wir wendeten ihr wendetet Sie wendeten
-Imperativs: wend, wendet!
-Partizip I: wendend
-Partizip II: gewendet
-#### zu werben
-Note:
-Präsens: ich werbe du wirbst er wirbt wir werben ihr werbt Sie werben
-Ind. Präteritum: ich warb du warbst er warb wir warben ihr warbt Sie warben
-Sub. Präteritum: ich würbe du würbst er würbe wir würben ihr würbt Sie würben
-Imperativs: wirb! werbt!
-Partizip I: werbend
-Partizip II: geworben
-#### zu werfen
-Note:
-Präsens: ich werfe du wirfst er wirft wir werfen ihr werft Sie werfen
-Ind. Präteritum: ich warf du warfst er warf wir warfen ihr warft Sie warfen
-Sub. Präteritum: ich würfe du würfst er würfe wir würfen ihr würft Sie würfen
-Imperativs: wirf! werft!
-Partizip I: werfend
-Partizip II: geworfen
-#### zu wissen
-Note: For subjunctive, both “wüsste” and “würde wissen” are common.
+####
+zu bleiben
+Aux: ist
+Kontext: hier
+Note: Ablaut ei→ie→ie: beweisen, gedeihen, leihen, reiben, scheiden, scheinen, schreiben, schreien, schweigen, steigen, treiben, vermeiden, verzeihen.
+Präsens: ich bleibe du bleibst er bleibt wir bleiben ihr bleibt Sie bleiben
+Ind. Präteritum: ich blieb du bliebst er blieb wir blieben ihr bliebt Sie blieben
+Sub. Präteritum: ich bliebe du bliebest er bliebe wir blieben ihr bliebet Sie blieben
+Imperativs: bleib, bleibt!
+Partizip I: bleibend
+Partizip II: geblieben
+####
+zu bringen
+Aux: hat
+Kontext: das
+Note: Gemischtes Verb (Prät. -te): brennen, denken, kennen, nennen, rennen, senden, wenden.
+Präsens: ich bringe du bringst er bringt wir bringen ihr bringt Sie bringen
+Ind. Präteritum: ich brachte du brachtest er brachte wir brachten ihr brachtet Sie brachten
+Sub. Präteritum: ich brächte du brächtest er brächte wir brächten ihr brächtet Sie brächten
+Imperativs: bring, bringt!
+Partizip I: bringend
+Partizip II: gebracht
+####
+zu nehmen
+Aux: hat
+Kontext: es
+Note: Ablaut e→a→o: befehlen, brechen, empfehlen, gelten, helfen, sprechen, stechen, stehlen, sterben, treffen, verbergen, verderben, werben, werfen.
+Präsens: ich nehme du nimmst er nimmt wir nehmen ihr nehmt Sie nehmen
+Ind. Präteritum: ich nahm du nahmst er nahm wir nahmen ihr nahmt Sie nahmen
+Sub. Präteritum: ich nähme du nähmst er nähme wir nähmen ihr nähmt Sie nähmen
+Imperativs: nimm! nehmt!
+Partizip I: nehmend
+Partizip II: genommen
+####
+zu wissen
+Aux: hat
+Kontext: alles
+Note: Präsens wie Modalverb: ich weiß, du weißt, er weiß. Prät.: wusste. For subjunctive, both “wüsste” and “würde wissen” are common.
 Präsens: ich weiß du weißt er weiß wir wissen ihr wisst Sie wissen
 Ind. Präteritum: ich wusste du wusstest er wusste wir wussten ihr wusstet Sie wussten
 Sub. Präteritum: ich wüsste du wüsstest er wüsste wir wüssten ihr wüsstet Sie wüssten
 Imperativs: wisse! wisst!
 Partizip I: wissend
 Partizip II: gewusst
-#### zu ziehen
-Note: The auxiliary verb “sein” is used in the sense “to wander, to move”, e.g. “er ist nach Berlin gezogen” (he moved to Berlin), and similarly for related “umziehen” (to move (the place where you live) completely).
+####
+zu finden
+Aux: hat
+Kontext: es
+Note: Ablaut i→a→u: binden, klingen, schwingen, singen, sinken, springen, stinken, trinken, verschwinden, zwingen.
+Präsens: ich finde du findest er findet wir finden ihr findet Sie finden
+Ind. Präteritum: ich fand du fandst er fand wir fanden ihr fandet Sie fanden
+Sub. Präteritum: ich fände du fändest er fände wir fänden ihr fändet Sie fänden
+Imperativs: find, findet!
+Partizip I: findend
+Partizip II: gefunden
+####
+zu sprechen
+Aux: hat
+Kontext: viel
+Note: Ablaut e→a→o: befehlen, brechen, empfehlen, gelten, helfen, nehmen, stechen, stehlen, sterben, treffen, verbergen, verderben, werben, werfen.
+Präsens: ich spreche du sprichst er spricht wir sprechen ihr sprecht Sie sprechen
+Ind. Präteritum: ich sprach du sprachst er sprach wir sprachen ihr spracht Sie sprachen
+Sub. Präteritum: ich spräche du sprächst er spräche wir sprächen ihr sprächt Sie sprächen
+Imperativs: sprich! sprecht!
+Partizip I: sprechend
+Partizip II: gesprochen
+####
+zu fahren
+Aux: ist
+Kontext: nach Hause
+Note: Ablaut a→u→a: graben, schlagen, tragen, waschen. Aux ist for intransitive travel; hat when driving something. In the sense of movement, the auxiliary verb is “sein”. Fahren can also mean “to drive a vehicle”, in which case the auxiliary verb is “haben”, e.g. “er hat den Wagen nach Berlin gefahren”.
+Präsens: ich fahre du fährst er fährt wir fahren ihr fahrt Sie fahren
+Ind. Präteritum: ich fuhr du fuhrst er fuhr wir fuhren ihr fuhrt Sie fuhren
+Sub. Präteritum: ich führe du führst er führe wir führen ihr führt Sie führen
+Imperativs: fahr, fahrt!
+Partizip I: fahrend
+Partizip II: gefahren
+####
+zu halten
+Aux: hat
+Kontext: das
+Note: Ablaut a→ie→a: blasen, braten, fallen, lassen, schlafen.
+Präsens: ich halte du hältst er hält wir halten ihr haltet Sie halten
+Ind. Präteritum: ich hielt du hieltst er hielt wir hielten ihr hieltet Sie hielten
+Sub. Präteritum: ich hielte du hieltest er hielte wir hielten ihr hieltet Sie hielten
+Imperativs: halt, haltet!
+Partizip I: haltend
+Partizip II: gehalten
+####
+zu fallen
+Aux: ist
+Kontext: tief
+Note: Ablaut a→ie→a: blasen, braten, halten, lassen, schlafen.
+Präsens: ich falle du fällst er fällt wir fallen ihr fallt Sie fallen
+Ind. Präteritum: ich fiel du fielst er fiel wir fielen ihr fielt Sie fielen
+Sub. Präteritum: ich fiele du fielest er fiele wir fielen ihr fielet Sie fielen
+Imperativs: fall, fallt!
+Partizip I: fallend
+Partizip II: gefallen
+####
+zu laufen
+Aux: ist
+Kontext: schnell
+Note: Ablaut au→ie→au.
+Präsens: ich laufe du läufst er läuft wir laufen ihr lauft Sie laufen
+Ind. Präteritum: ich lief du liefst er lief wir liefen ihr lieft Sie liefen
+Sub. Präteritum: ich liefe du liefest er liefe wir liefen ihr liefet Sie liefen
+Imperativs: lauf, lauft!
+Partizip I: laufend
+Partizip II: gelaufen
+####
+zu denken
+Aux: hat
+Kontext: daran
+Note: Gemischtes Verb (Prät. -te): brennen, bringen, kennen, nennen, rennen, senden, wenden.
+Präsens: ich denke du denkst er denkt wir denken ihr denkt Sie denken
+Ind. Präteritum: ich dachte du dachtest er dachte wir dachten ihr dachtet Sie dachten
+Sub. Präteritum: ich dächte du dächtest er dächte wir dächten ihr dächtet Sie dächten
+Imperativs: denk, denkt!
+Partizip I: denkend
+Partizip II: gedacht
+####
+zu schreiben
+Aux: hat
+Kontext: einen Brief
+Note: Ablaut ei→ie→ie: beweisen, bleiben, gedeihen, leihen, reiben, scheiden, scheinen, schreien, schweigen, steigen, treiben, vermeiden, verzeihen.
+Präsens: ich schreibe du schreibst er schreibt wir schreiben ihr schreibt Sie schreiben
+Ind. Präteritum: ich schrieb du schriebst er schrieb wir schrieben ihr schriebt Sie schrieben
+Sub. Präteritum: ich schriebe du schriebest er schriebe wir schrieben ihr schriebet Sie schrieben
+Imperativs: schreib, schreibt!
+Partizip I: schreibend
+Partizip II: geschrieben
+####
+zu essen
+Aux: hat
+Kontext: das Brot
+Note: Ablaut e→a→e: fressen, geben, messen, sehen, treten.
+Präsens: ich esse du isst er isst wir essen ihr esst Sie essen
+Ind. Präteritum: ich aß du aßt er aß wir aßen ihr aßt Sie aßen
+Sub. Präteritum: ich äße du äßest er äße wir äßen ihr äßet Sie äßen
+Imperativs: iss! esst!
+Partizip I: essend
+Partizip II: gegessen
+####
+zu schlagen
+Aux: hat
+Kontext: ihn
+Note: Ablaut a→u→a: fahren, graben, tragen, waschen.
+Präsens: ich schlage du schlägst er schlägt wir schlagen ihr schlagt Sie schlagen
+Ind. Präteritum: ich schlug du schlugst er schlug wir schlugen ihr schlugt Sie schlugen
+Sub. Präteritum: ich schlüge du schlügest er schlüge wir schlügen ihr schlüget Sie schlügen
+Imperativs: schlag, schlagt!
+Partizip I: schlagend
+Partizip II: geschlagen
+####
+zu treffen
+Aux: hat
+Kontext: ihn
+Note: Ablaut e→a→o: befehlen, brechen, empfehlen, gelten, helfen, nehmen, sprechen, stechen, stehlen, sterben, verbergen, verderben, werben, werfen.
+Präsens: ich treffe du triffst er trifft wir treffen ihr trefft Sie treffen
+Ind. Präteritum: ich traf du trafst er traf wir trafen ihr traft Sie trafen
+Sub. Präteritum: ich träfe du träfst er träfe wir träfen ihr träft Sie träfen
+Imperativs: triff! trefft!
+Partizip I: treffend
+Partizip II: getroffen
+####
+zu rufen
+Aux: hat
+Kontext: laut
+Note: Ablaut u→ie→u.
+Präsens: ich rufe du rufst er ruft wir rufen ihr ruft Sie rufen
+Ind. Präteritum: ich rief du riefst er rief wir riefen ihr rieft Sie riefen
+Sub. Präteritum: ich riefe du riefest er riefe wir riefen ihr riefet Sie riefen
+Imperativs: ruf, ruft!
+Partizip I: rufend
+Partizip II: gerufen
+####
+zu tragen
+Aux: hat
+Kontext: es
+Note: Ablaut a→u→a: fahren, graben, schlagen, waschen.
+Präsens: ich trage du trägst er trägt wir tragen ihr tragt Sie tragen
+Ind. Präteritum: ich trug du trugst er trug wir trugen ihr trugt Sie trugen
+Sub. Präteritum: ich trüge du trügest er trüge wir trügen ihr trüget Sie trügen
+Imperativs: trag, tragt!
+Partizip I: tragend
+Partizip II: getragen
+####
+zu ziehen
+Aux: hat
+Kontext: es
+Note: Ablaut ie→o→o: biegen, bieten, fliegen, fliehen, frieren, kriechen, riechen, schieben, verlieren. Aux hat when pulling; ist when relocating (umziehen). The auxiliary verb “sein” is used in the sense “to wander, to move”, e.g. “er ist nach Berlin gezogen” (he moved to Berlin), and similarly for related “umziehen” (to move (the place where you live) completely).
 Präsens: ich ziehe du ziehst er zieht wir ziehen ihr zieht Sie ziehen
 Ind. Präteritum: ich zog du zogst er zog wir zogen ihr zogt Sie zogen
 Sub. Präteritum: ich zöge du zögst er zöge wir zögen ihr zöget Sie zögen
 Imperativs: zieh, zieht!
 Partizip I: ziehend
 Partizip II: gezogen
-#### zu zwingen
-Note:
+####
+zu treten
+Aux: hat
+Kontext: danach
+Note: Ablaut e→a→e: essen, fressen, geben, messen, sehen. Aux hat when kicking; ist when stepping/moving into a space. In the meaning “to step somewhere”, the auxiliary verb is “haben”, e.g. “beim Tanzen hat er seiner Partnerin auf den Fuß getreten” (he stepped on his partner’s foot while dancing”. In the meaning “to make a few steps”, the auxiliary verb is “sein”, e.g. “er ist zu uns getreten” (he approached us).
+Präsens: ich trete du trittst er tritt wir treten ihr tretet Sie treten
+Ind. Präteritum: ich trat du tratst er trat wir traten ihr tratet Sie traten
+Sub. Präteritum: ich träte du trätest er träte wir träten ihr trätet Sie träten
+Imperativs: tritt! tretet!
+Partizip I: tretend
+Partizip II: getreten
+####
+zu werfen
+Aux: hat
+Kontext: es
+Note: Ablaut e→a→o: befehlen, brechen, empfehlen, gelten, helfen, nehmen, sprechen, stechen, stehlen, sterben, treffen, verbergen, verderben, werben.
+Präsens: ich werfe du wirfst er wirft wir werfen ihr werft Sie werfen
+Ind. Präteritum: ich warf du warfst er warf wir warfen ihr warft Sie warfen
+Sub. Präteritum: ich würfe du würfst er würfe wir würfen ihr würft Sie würfen
+Imperativs: wirf! werft!
+Partizip I: werfend
+Partizip II: geworfen
+####
+zu sterben
+Aux: ist
+Kontext: bald
+Note: Ablaut e→a→o: befehlen, brechen, empfehlen, gelten, helfen, nehmen, sprechen, stechen, stehlen, treffen, verbergen, verderben, werben, werfen.
+Präsens: ich sterbe du stirbst er stirbt wir sterben ihr sterbt Sie sterben
+Ind. Präteritum: ich starb du starbst er starb wir starben ihr starbt Sie starben
+Sub. Präteritum: ich stürbe du stürbst er stürbe wir stürben ihr stürbt Sie stürben
+Imperativs: stirb! sterbt!
+Partizip I: sterbend
+Partizip II: gestorben
+####
+zu verlieren
+Aux: hat
+Kontext: es
+Note: Ablaut ie→o→o: biegen, bieten, fliegen, fliehen, frieren, kriechen, riechen, schieben, ziehen.
+Präsens: ich verliere du verlierst er verliert wir verlieren ihr verliert Sie verlieren
+Ind. Präteritum: ich verlor du verlorst er verlor wir verloren ihr verlort Sie verloren
+Sub. Präteritum: ich verlöre du verlörst er verlöre wir verlören ihr verlört Sie verlören
+Imperativs: verlier, verliert!
+Partizip I: verlierend
+Partizip II: verloren
+####
+zu stehlen
+Aux: hat
+Kontext: es
+Note: Ablaut e→a→o: befehlen, brechen, empfehlen, gelten, helfen, nehmen, sprechen, stechen, sterben, treffen, verbergen, verderben, werben, werfen.
+Präsens: ich stehle du stiehlst er stiehlt wir stehlen ihr stehlt Sie stehlen
+Ind. Präteritum: ich stahl du stahlst er stahl wir stahlen ihr stahlt Sie stahlen
+Sub. Präteritum: ich stöhle du stöhlst er stöhle wir stöhlen ihr stöhlt Sie stöhlen
+Imperativs: stiehl! stehlt!
+Partizip I: stehlend
+Partizip II: gestohlen
+####
+zu sitzen
+Aux: hat
+Kontext: still
+Note: Ablaut i→a→e (wie bitten). The auxiliary verb “sein” is used in the South of Germany, “haben” is used in the North of Germany.
+Präsens: ich sitze du sitzt er sitzt wir sitzen ihr sitzt Sie sitzen
+Ind. Präteritum: ich saß du saßest er saß wir saßen ihr saßt Sie saßen
+Sub. Präteritum: ich säße du säßest er säße wir säßen ihr säßt Sie säßen
+Imperativs: sitz! sitzt!
+Partizip I: sitzend
+Partizip II: gesessen
+####
+zu steigen
+Aux: ist
+Kontext: hoch
+Note: Ablaut ei→ie→ie: beweisen, bleiben, gedeihen, leihen, reiben, scheiden, scheinen, schreiben, schreien, schweigen, treiben, vermeiden, verzeihen.
+Präsens: ich steige du steigst er steigt wir steigen ihr steigt Sie steigen
+Ind. Präteritum: ich stieg du stiegst er stieg wir stiegen ihr stiegt Sie stiegen
+Sub. Präteritum: ich stiege du stiegest er stiege wir stiegen ihr stieget Sie stiegen
+Imperativs: steig, steigt!
+Partizip I: steigend
+Partizip II: gestiegen
+####
+zu brechen
+Aux: hat
+Kontext: es
+Note: Ablaut e→a→o: befehlen, empfehlen, gelten, helfen, nehmen, sprechen, stechen, stehlen, sterben, treffen, verbergen, verderben, werben, werfen. Aux hat when transitive; ist when intransitive (zerbrechen). If someone has broken something, “er hat es gebrochen”. If something has broken by itself, “es ist gebrochen”.
+Präsens: ich breche du brichst er bricht wir brechen ihr brecht Sie brechen
+Ind. Präteritum: ich brach du brachst er brach wir brachen ihr bracht Sie brachen
+Sub. Präteritum: ich bräche du brächst er bräche wir brächen ihr brächt Sie brächen
+Imperativs: brich! brecht!
+Partizip I: brechend
+Partizip II: gebrochen
+####
+zu wenden
+Aux: hat
+Kontext: das Blatt
+Note: Gemischtes Verb (Prät. -te): brennen, bringen, denken, kennen, nennen, rennen, senden.
+Präsens: ich wende du wendest er wendet wir wenden ihr wendet Sie wenden
+Ind. Präteritum: ich wendete du wendetest er wendete wir wendeten ihr wendetet Sie wendeten
+Imperativs: wend, wendet!
+Partizip I: wendend
+Partizip II: gewendet
+####
+zu helfen
+Aux: hat
+Kontext: ihm
+Note: Ablaut e→a→o: befehlen, brechen, empfehlen, gelten, nehmen, sprechen, stechen, stehlen, sterben, treffen, verbergen, verderben, werben, werfen.
+Präsens: ich helfe du hilfst er hilft wir helfen ihr helft Sie helfen
+Ind. Präteritum: ich half du halfst er half wir halfen ihr halft Sie halfen
+Sub. Präteritum: ich hülfe du hülfst er hülfe wir hülfen ihr hülft Sie hülfen
+Imperativs: hilf! helft!
+Partizip I: helfend
+Partizip II: geholfen
+####
+zu beginnen
+Aux: hat
+Kontext: die Arbeit
+Note: Ablaut i→a→o: gewinnen, schwimmen.
+Präsens: ich beginne du beginnst er beginnt wir beginnen ihr beginnt Sie beginnen
+Ind. Präteritum: ich begann du begannst er begann wir begannen ihr begannt Sie begannen
+Sub. Präteritum: ich begönne du begönnst er begönne wir begönnen ihr begönnt Sie begönnen
+Imperativs: beginn, beginnt!
+Partizip I: beginnend
+Partizip II: begonnen
+####
+zu senden
+Aux: hat
+Kontext: das
+Note: Gemischtes Verb (Prät. -te): brennen, bringen, denken, kennen, nennen, rennen, wenden. This conjugation is used when “senden” means “to send something physically”, such as a package or a letter. It can also mean “to broadcast or send electronically”, but in this sense it is regular, e.g. “ich habe ihm eine E-Mail gesendet” (I have sent him an e-mail).
+Präsens: ich sende du sendest er sendet wir senden ihr sendet Sie senden
+Ind. Präteritum: ich sandte du sandtest er sandte wir sandten ihr sandtet Sie sandten
+Sub. Präteritum: ich sendete du sendetest er sendete wir sendeten ihr sendetet Sie sendeten
+Imperativs: send, sendet!
+Partizip I: sendend
+Partizip II: gesandt
+####
+zu nennen
+Aux: hat
+Kontext: ihn so
+Note: Gemischtes Verb (Prät. -te): brennen, bringen, denken, kennen, rennen, senden, wenden.
+Präsens: ich nenne du nennst er nennt wir nennen ihr nennt Sie nennen
+Ind. Präteritum: ich nannte du nanntest er nannte wir nannten ihr nanntet Sie nannten
+Sub. Präteritum: ich nennte du nenntest er nennte wir nennten ihr nenntet Sie nennten
+Imperativs: nenn, nennt!
+Partizip I: nennend
+Partizip II: genannt
+####
+zu kennen
+Aux: hat
+Kontext: ihn
+Note: Gemischtes Verb (Prät. -te): brennen, bringen, denken, nennen, rennen, senden, wenden.
+Präsens: ich kenne du kennst er kennt wir kennen ihr kennt Sie kennen
+Ind. Präteritum: ich kannte du kanntest er kannte wir kannten ihr kanntet Sie kannten
+Sub. Präteritum: ich kennte du kenntest er kennte wir kennten ihr kenntet Sie kennten
+Imperativs: kenn, kennt!
+Partizip I: kennend
+Partizip II: gekannt
+####
+zu schlafen
+Aux: hat
+Kontext: tief
+Note: Ablaut a→ie→a: blasen, braten, fallen, halten, lassen.
+Präsens: ich schlafe du schläfst er schläft wir schlafen ihr schlaft Sie schlafen
+Ind. Präteritum: ich schlief du schliefst er schlief wir schliefen ihr schlieft Sie schliefen
+Sub. Präteritum: ich schliefe du schliefest er schliefe wir schliefen ihr schliefet Sie schliefen
+Imperativs: schlaf, schlaft!
+Partizip I: schlafend
+Partizip II: geschlafen
+####
+zu gewinnen
+Aux: hat
+Kontext: das Spiel
+Note: Ablaut i→a→o: beginnen, schwimmen.
+Präsens: ich gewinne du gewinnst er gewinnt wir gewinnen ihr gewinnt Sie gewinnen
+Ind. Präteritum: ich gewann du gewannst er gewann wir gewannen ihr gewannt Sie gewannen
+Sub. Präteritum: ich gewönne du gewönnst er gewönne wir gewönnen ihr gewönnt Sie gewönnen
+Imperativs: gewinn, gewinnt!
+Partizip I: gewinnend
+Partizip II: gewonnen
+####
+zu bekommen
+Aux: hat
+Kontext: Hilfe
+Note: Ablaut o→a→o (wie kommen). Aux hat (= 'to receive', nicht Bewegung).
+Präsens: ich bekomme du bekommst er bekommt wir bekommen ihr bekommt Sie bekommen
+Ind. Präteritum: ich bekam du bekamst er bekam wir bekamen ihr bekamt Sie bekamen
+Sub. Präteritum: ich bekäme du bekämst er bekäme wir bekämen ihr bekämt Sie bekämen
+Imperativs: bekomm, bekommt!
+Partizip I: bekommend
+Partizip II: bekommen
+####
+zu reiten
+Aux: ist
+Kontext: schnell
+Note: Ablaut ei→i→i: gleichen, gleiten, greifen, leiden, pfeifen, schneiden, streichen, streiten. Aux ist for intransitive riding; hat in some regions/uses. For most meanings both “haben” and “sein” as auxiliary verbs are possible, but for the meaning “to ride a horse”, “sein” is preferred (e.g. “er ist nach Berlin geritten”). If it is used to specify the ridden animal, the auxiliary verb is “haben”, e.g. “er hat ein Kamel geritten” (he rode a camel).
+Präsens: ich reite du reitest er reitet wir reiten ihr reitet Sie reiten
+Ind. Präteritum: ich ritt du rittst er ritt wir ritten ihr rittet Sie ritten
+Sub. Präteritum: ich ritte du rittest er ritte wir ritten ihr rittet Sie ritten
+Imperativs: reit, reitet!
+Partizip I: reitend
+Partizip II: geritten
+####
+zu heben
+Aux: hat
+Kontext: es
+Note: Ablaut e→o→o. Konj. II: höbe.
+Präsens: ich hebe du hebst er hebt wir heben ihr hebt Sie heben
+Ind. Präteritum: ich hub du hubst er hub wir huben ihr hubt Sie huben
+Sub. Präteritum: ich hübe du hübst er hübe wir hüben ihr hübt Sie hüben
+Imperativs: heb, hebt!
+Partizip I: hebend
+Partizip II: gehoben
+####
+zu bitten
+Aux: hat
+Kontext: ihn
+Note: Ablaut i→a→e (wie sitzen).
+Präsens: ich bitte du bittest er bittet wir bitten ihr bittet Sie bitten
+Ind. Präteritum: ich bat du batst er bat wir baten ihr batet Sie baten
+Sub. Präteritum: ich bäte du bätest er bäte wir bäten ihr bätet Sie bäten
+Imperativs: bitt, bittet!
+Partizip I: bittend
+Partizip II: gebeten
+####
+zu fliegen
+Aux: ist
+Kontext: hoch
+Note: Ablaut ie→o→o: biegen, bieten, fliehen, frieren, kriechen, riechen, schieben, verlieren, ziehen. Aux ist for intransitive flight; hat when piloting. In the sense of movement, the auxiliary verb is “sein”. Fliegen can also mean “to fly a plane”, in which case the auxiliary verb is “haben”, e.g. “der Pilot hat das Flugzeug geflogen”.
+Präsens: ich fliege du fliegst er fliegt wir fliegen ihr fliegt Sie fliegen
+Ind. Präteritum: ich flog du flogst er flog wir flogen ihr flogt Sie flogen
+Sub. Präteritum: ich flöge du flögest er flöge wir flögen ihr flöget Sie flögen
+Imperativs: flieg, fliegt!
+Partizip I: fliegend
+Partizip II: geflogen
+####
+zu trinken
+Aux: hat
+Kontext: Wasser
+Note: Ablaut i→a→u: binden, finden, klingen, schwingen, singen, sinken, springen, stinken, verschwinden, zwingen.
+Präsens: ich trinke du trinkst er trinkt wir trinken ihr trinkt Sie trinken
+Ind. Präteritum: ich trank du trankst er trank wir tranken ihr trankt Sie tranken
+Sub. Präteritum: ich tränke du tränkest er tränke wir tränken ihr tränket Sie tränken
+Imperativs: trink, trinkt!
+Partizip I: trinkend
+Partizip II: getrunken
+####
+zu biegen
+Aux: hat
+Kontext: es
+Note: Ablaut ie→o→o: bieten, fliegen, fliehen, frieren, kriechen, riechen, schieben, verlieren, ziehen. Aux ist when turning/veering (usually prefixed: abbiegen, einbiegen). In the sense of bending, the auxiliary verb is “haben” (e.g. “ich habe das Rohr gebogen”). In the sense of turning, which is used mostly with the prefix “ab-”, the auxiliary verb is “sein”, e.g. “ich bin rechts abgebogen”.
+Präsens: ich biege du biegst er biegt wir biegen ihr biegt Sie biegen
+Ind. Präteritum: ich bog du bogst er bog wir bogen ihr bogt Sie bogen
+Sub. Präteritum: ich böge du bögest er böge wir bögen ihr böget Sie bögen
+Imperativs: bieg, biegt!
+Partizip I: biegend
+Partizip II: gebogen
+####
+zu reiben
+Aux: hat
+Kontext: es
+Note: Ablaut ei→ie→ie: beweisen, bleiben, gedeihen, leihen, scheiden, scheinen, schreiben, schreien, schweigen, steigen, treiben, vermeiden, verzeihen.
+Präsens: ich reibe du reibst er reibt wir reiben ihr reibt Sie reiben
+Ind. Präteritum: ich rieb du riebst er rieb wir rieben ihr riebt Sie rieben
+Sub. Präteritum: ich riebe du riebest er riebe wir rieben ihr riebet Sie rieben
+Imperativs: reib, reibt!
+Partizip I: reibend
+Partizip II: gerieben
+####
+zu greifen
+Aux: hat
+Kontext: danach
+Note: Ablaut ei→i→i: gleichen, gleiten, leiden, pfeifen, reiten, schneiden, streichen, streiten.
+Präsens: ich greife du greifst er greift wir greifen ihr greift Sie greifen
+Ind. Präteritum: ich griff du griffst er griff wir griffen ihr grifft Sie griffen
+Sub. Präteritum: ich griffe du griffest er griffe wir griffen ihr griffet Sie griffen
+Imperativs: greif, greift!
+Partizip I: greifend
+Partizip II: gegriffen
+####
+zu streichen
+Aux: hat
+Kontext: es
+Note: Ablaut ei→i→i: gleichen, gleiten, greifen, leiden, pfeifen, reiten, schneiden, streiten. In the sense of “stroking” (without a direct object) the auxiliary verb is “sein”, e.g. “er ist ihr übers Haar gestrichen”. Otherwise, it is usually “haben”.
+Präsens: ich streiche du streichst er streicht wir streichen ihr streicht Sie streichen
+Ind. Präteritum: ich strich du strichst er strich wir strichen ihr stricht Sie strichen
+Sub. Präteritum: ich striche du strichest er striche wir strichen ihr strichet Sie strichen
+Imperativs: streich, streicht!
+Partizip I: streichend
+Partizip II: gestrichen
+####
+zu schneiden
+Aux: hat
+Kontext: das Brot
+Note: Ablaut ei→i→i: gleichen, gleiten, greifen, leiden, pfeifen, reiten, streichen, streiten.
+Präsens: ich schneide du schneidest er schneidet wir schneiden ihr schneidet Sie schneiden
+Ind. Präteritum: ich schnitt du schnittst er schnitt wir schnitten ihr schnittet Sie schnitten
+Sub. Präteritum: ich schnitte du schnittest er schnitte wir schnitten ihr schnittet Sie schnitten
+Imperativs: schneid, schneidet!
+Partizip I: schneidend
+Partizip II: geschnitten
+####
+zu leiden
+Aux: hat
+Kontext: darunter
+Note: Ablaut ei→i→i: gleichen, gleiten, greifen, pfeifen, reiten, schneiden, streichen, streiten.
+Präsens: ich leide du leidest er leidet wir leiden ihr leidet Sie leiden
+Ind. Präteritum: ich litt du littst er litt wir litten ihr littet Sie litten
+Sub. Präteritum: ich litte du littest er litte wir litten ihr littet Sie litten
+Imperativs: leide! leidet!
+Partizip I: leidend
+Partizip II: gelitten
+####
+zu schweigen
+Aux: hat
+Kontext: lange
+Note: Ablaut ei→ie→ie: beweisen, bleiben, gedeihen, leihen, reiben, scheiden, scheinen, schreiben, schreien, steigen, treiben, vermeiden, verzeihen.
+Präsens: ich schweige du schweigst er schweigt wir schweigen ihr schweigt Sie schweigen
+Ind. Präteritum: ich schwieg du schwiegst er schwieg wir schwiegen ihr schwiegt Sie schwiegen
+Sub. Präteritum: ich schwiege du schwiegest er schwiege wir schwiegen ihr schwieget Sie schwiegen
+Imperativs: schweig, schweigt!
+Partizip I: schweigend
+Partizip II: geschwiegen
+####
+zu scheinen
+Aux: hat
+Kontext: hell
+Note: Ablaut ei→ie→ie: beweisen, bleiben, gedeihen, leihen, reiben, scheiden, schreiben, schreien, schweigen, steigen, treiben, vermeiden, verzeihen.
+Präsens: ich scheine du scheinst er scheint wir scheinen ihr scheint Sie scheinen
+Ind. Präteritum: ich schien du schienst er schien wir schienen ihr schient Sie schienen
+Sub. Präteritum: ich schiene du schienest er schiene wir schienen ihr schienet Sie schienen
+Imperativs: schein, scheint!
+Partizip I: scheinend
+Partizip II: geschienen
+####
+zu fangen
+Aux: hat
+Kontext: ihn
+Note: Sonderablaut a→i→a (nicht a→ie→a wie halten/lassen).
+Präsens: ich fange du fängst er fängt wir fangen ihr fangt Sie fangen
+Ind. Präteritum: ich fing du fingst er fing wir fingen ihr fingt Sie fingen
+Sub. Präteritum: ich finge du fingest er finge wir fingen ihr finget Sie fingen
+Imperativs: fang, fangt!
+Partizip I: fangend
+Partizip II: gefangen
+####
+zu messen
+Aux: hat
+Kontext: es
+Note: Ablaut e→a→e: essen, fressen, geben, sehen, treten.
+Präsens: ich messe du misst er misst wir messen ihr messt Sie messen
+Ind. Präteritum: ich maß du maßest er maß wir maßen ihr maßt Sie maßen
+Sub. Präteritum: ich mäße du mäßest er mäße wir mäßen ihr mäßet Sie mäßen
+Imperativs: miss! messt!
+Partizip I: messend
+Partizip II: gemessen
+####
+zu rennen
+Aux: ist
+Kontext: schnell
+Note: Gemischtes Verb (Prät. -te): brennen, bringen, denken, kennen, nennen, senden, wenden.
+Präsens: ich renne du rennst er rennt wir rennen ihr rennt Sie rennen
+Ind. Präteritum: ich rannte du ranntest er rannte wir rannten ihr ranntet Sie rannten
+Sub. Präteritum: ich rennte du renntest er rennte wir rennten ihr renntet Sie rennten
+Imperativs: renn, rennt!
+Partizip I: rennend
+Partizip II: gerannt
+####
+zu schwimmen
+Aux: ist
+Kontext: schnell
+Note: Ablaut i→a→o: beginnen, gewinnen. Aux ist for motion (A→B); hat/ist for the activity (regional). When the verb signifies movement, the auxiliary verb is “sein”, e.g. “er ist zur Insel geschwommen” (he swam to the island). When it means just the activity, both “haben” and “sein” are possible, “haben” is preferred in the North of Germany, “sein” in the South.
+Präsens: ich schwimme du schwimmst er schwimmt wir schwimmen ihr schwimmt Sie schwimmen
+Ind. Präteritum: ich schwamm du schwammst er schwamm wir schwammen ihr schwammt Sie schwammen
+Sub. Präteritum: ich schwömme du schwömmst er schwömme wir schwömmen ihr schwömmt Sie schwömmen
+Imperativs: schwimm, schwimmt!
+Partizip I: schwimmend
+Partizip II: geschwommen
+####
+zu singen
+Aux: hat
+Kontext: laut
+Note: Ablaut i→a→u: binden, finden, klingen, schwingen, sinken, springen, stinken, trinken, verschwinden, zwingen.
+Präsens: ich singe du singst er singt wir singen ihr singt Sie singen
+Ind. Präteritum: ich sang du sangst er sang wir sangen ihr sangt Sie sangen
+Sub. Präteritum: ich sänge du sängest er sänge wir sängen ihr sänget Sie sängen
+Imperativs: sing, singt!
+Partizip I: singend
+Partizip II: gesungen
+####
+zu schreien
+Aux: hat
+Kontext: laut
+Note: Ablaut ei→ie→ie: beweisen, bleiben, gedeihen, leihen, reiben, scheiden, scheinen, schreiben, schweigen, steigen, treiben, vermeiden, verzeihen.
+Präsens: ich schreie du schreist er schreit wir schreien ihr schreit Sie schreien
+Ind. Präteritum: ich schrie du schriest er schrie wir schrien ihr schriet Sie schrien
+Imperativs: schrei, schreit!
+Partizip I: schreiend
+Partizip II: geschrien
+####
+zu waschen
+Aux: hat
+Kontext: das Auto
+Note: Ablaut a→u→a: fahren, graben, schlagen, tragen.
+Präsens: ich wasche du wäschst er wäscht wir waschen ihr wascht Sie waschen
+Ind. Präteritum: ich wusch du wuschst er wusch wir wuschen ihr wuscht Sie wuschen
+Sub. Präteritum: ich wüsche du wüschst er wüsche wir wüschen ihr wüscht Sie wüschen
+Imperativs: wasch, wascht!
+Partizip I: waschend
+Partizip II: gewaschen
+####
+zu treiben
+Aux: hat
+Kontext: es
+Note: Ablaut ei→ie→ie: beweisen, bleiben, gedeihen, leihen, reiben, scheiden, scheinen, schreiben, schreien, schweigen, steigen, vermeiden, verzeihen. Aux hat when transitive; ist when drifting (im Wind getrieben). The auxiliary verb is “haben” in all meanings apart from “being moved forward”, e.g. “das Eis ist auf dem Spiegel des Flusses getrieben” (the ice moved on the surface of the river).
+Präsens: ich treibe du treibst er treibt wir treiben ihr treibt Sie treiben
+Ind. Präteritum: ich trieb du triebst er trieb wir trieben ihr triebt Sie trieben
+Sub. Präteritum: ich triebe du triebest er triebe wir trieben ihr triebet Sie trieben
+Imperativs: treib, treibt!
+Partizip I: treibend
+Partizip II: getrieben
+####
+zu streiten
+Aux: hat
+Kontext: oft
+Note: Ablaut ei→i→i: gleichen, gleiten, greifen, leiden, pfeifen, reiten, schneiden, streichen.
+Präsens: ich streite du streitest er streitet wir streiten ihr streitet Sie streiten
+Ind. Präteritum: ich stritt du strittst er stritt wir stritten ihr strittet Sie stritten
+Sub. Präteritum: ich stritte du strittest er stritte wir stritten ihr strittet Sie stritten
+Imperativs: streit, streitet!
+Partizip I: streitend
+Partizip II: gestritten
+####
+zu brennen
+Aux: hat
+Kontext: hell
+Note: Gemischtes Verb (Prät. -te): bringen, denken, kennen, nennen, rennen, senden, wenden.
+Präsens: ich brenne du brennst er brennt wir brennen ihr brennt Sie brennen
+Ind. Präteritum: ich brannte du branntest er brannte wir brannten ihr branntet Sie brannten
+Sub. Präteritum: ich brennte du brenntest er brennte wir brennten ihr brenntet Sie brennten
+Imperativs: brenn, brennt!
+Partizip I: brennend
+Partizip II: gebrannt
+####
+zu schieben
+Aux: hat
+Kontext: es
+Note: Ablaut ie→o→o: biegen, bieten, fliegen, fliehen, frieren, kriechen, riechen, verlieren, ziehen.
+Präsens: ich schiebe du schiebst er schiebt wir schieben ihr schiebt Sie schieben
+Ind. Präteritum: ich schob du schobst er schob wir schoben ihr schobt Sie schoben
+Sub. Präteritum: ich schöbe du schöbst er schöbe wir schöben ihr schöbt Sie schöben
+Imperativs: schieb, schiebt!
+Partizip I: schiebend
+Partizip II: geschoben
+####
+zu binden
+Aux: hat
+Kontext: es
+Note: Ablaut i→a→u: finden, klingen, schwingen, singen, sinken, springen, stinken, trinken, verschwinden, zwingen.
+Präsens: ich binde du bindest er bindet wir binden ihr bindet Sie binden
+Ind. Präteritum: ich band du bandst er band wir banden ihr bandet Sie banden
+Sub. Präteritum: ich bände du bändest er bände wir bänden ihr bändet Sie bänden
+Imperativs: bind, bindet!
+Partizip I: bindend
+Partizip II: gebunden
+####
+zu bieten
+Aux: hat
+Kontext: Hilfe
+Note: Ablaut ie→o→o: biegen, fliegen, fliehen, frieren, kriechen, riechen, schieben, verlieren, ziehen.
+Präsens: ich biete du bietest er bietet wir bieten ihr bietet Sie bieten
+Ind. Präteritum: ich bot du botst er bot wir boten ihr botet Sie boten
+Sub. Präteritum: ich böte du bötest er böte wir böten ihr bötet Sie böten
+Imperativs: biet, bietet!
+Partizip I: bietend
+Partizip II: geboten
+####
+zu gelten
+Aux: hat
+Kontext: für alle
+Note: Ablaut e→a→o: befehlen, brechen, empfehlen, helfen, nehmen, sprechen, stechen, stehlen, sterben, treffen, verbergen, verderben, werben, werfen.
+Präsens: ich gelte du giltst er gilt wir gelten ihr geltet Sie gelten
+Ind. Präteritum: ich galt du galtst er galt wir galten ihr galtet Sie galten
+Sub. Präteritum: ich gölte du göltest er gölte wir gölten ihr göltet Sie gölten
+Imperativs: gilt! geltet!
+Partizip I: geltend
+Partizip II: gegolten
+####
+zu verschwinden
+Aux: ist
+Kontext: schnell
+Note: Ablaut i→a→u: binden, finden, klingen, schwingen, singen, sinken, springen, stinken, trinken, zwingen.
+Präsens: ich verschwinde du verschwindest er verschwindet wir verschwinden ihr verschwindet Sie verschwinden
+Ind. Präteritum: ich verschwand du verschwandst er verschwand wir verschwanden ihr verschwandet Sie verschwanden
+Sub. Präteritum: ich verschwände du verschwändest er verschwände wir verschwänden ihr verschwändet Sie verschwänden
+Imperativs: verschwind, verschwindet!
+Partizip I: verschwindend
+Partizip II: verschwunden
+####
+zu stechen
+Aux: hat
+Kontext: ihn
+Note: Ablaut e→a→o: befehlen, brechen, empfehlen, gelten, helfen, nehmen, sprechen, stehlen, sterben, treffen, verbergen, verderben, werben, werfen.
+Präsens: ich steche du stichst er sticht wir stechen ihr stecht Sie stechen
+Ind. Präteritum: ich stach du stachst er stach wir stachen ihr stacht Sie stachen
+Sub. Präteritum: ich stäche du stächst er stäche wir stächen ihr stächt Sie stächen
+Imperativs: stich! stecht!
+Partizip I: stechend
+Partizip II: gestochen
+####
+zu sinken
+Aux: ist
+Kontext: tief
+Note: Ablaut i→a→u: binden, finden, klingen, schwingen, singen, springen, stinken, trinken, verschwinden, zwingen.
+Präsens: ich sinke du sinkst er sinkt wir sinken ihr sinkt Sie sinken
+Ind. Präteritum: ich sank du sankst er sank wir sanken ihr sankt Sie sanken
+Sub. Präteritum: ich sänke du sänkst er sänke wir sänken ihr sänkt Sie sänken
+Imperativs: sink, sinkt!
+Partizip I: sinkend
+Partizip II: gesunken
+####
+zu riechen
+Aux: hat
+Kontext: gut
+Note: Ablaut ie→o→o: biegen, bieten, fliegen, fliehen, frieren, kriechen, schieben, verlieren, ziehen.
+Präsens: ich rieche du riechst er riecht wir riechen ihr riecht Sie riechen
+Ind. Präteritum: ich roch du rochst er roch wir rochen ihr rocht Sie rochen
+Sub. Präteritum: ich röche du röchst er röche wir röchen ihr röcht Sie röchen
+Imperativs: riech, riecht!
+Partizip I: riechend
+Partizip II: gerochen
+####
+zu werben
+Aux: hat
+Kontext: dafür
+Note: Ablaut e→a→o: befehlen, brechen, empfehlen, gelten, helfen, nehmen, sprechen, stechen, stehlen, sterben, treffen, verbergen, verderben, werfen.
+Präsens: ich werbe du wirbst er wirbt wir werben ihr werbt Sie werben
+Ind. Präteritum: ich warb du warbst er warb wir warben ihr warbt Sie warben
+Sub. Präteritum: ich würbe du würbst er würbe wir würben ihr würbt Sie würben
+Imperativs: wirb! werbt!
+Partizip I: werbend
+Partizip II: geworben
+####
+zu klingen
+Aux: hat
+Kontext: gut
+Note: Ablaut i→a→u: binden, finden, schwingen, singen, sinken, springen, stinken, trinken, verschwinden, zwingen.
+Präsens: ich klinge du klingst er klingt wir klingen ihr klingt Sie klingen
+Ind. Präteritum: ich klang du klangst er klang wir klangen ihr klangt Sie klangen
+Sub. Präteritum: ich klänge du klängest er klänge wir klängen ihr klänget Sie klängen
+Imperativs: kling, klingt!
+Partizip I: klingend
+Partizip II: geklungen
+####
+zu springen
+Aux: ist
+Kontext: hoch
+Note: Ablaut i→a→u: binden, finden, klingen, schwingen, singen, sinken, stinken, trinken, verschwinden, zwingen.
+Präsens: ich springe du springst er springt wir springen ihr springt Sie springen
+Ind. Präteritum: ich sprang du sprangst er sprang wir sprangen ihr sprangt Sie sprangen
+Sub. Präteritum: ich spränge du sprängest er spränge wir sprängen ihr spränget Sie sprängen
+Imperativs: spring, springt!
+Partizip I: springend
+Partizip II: gesprungen
+####
+zu frieren
+Aux: hat
+Kontext: sehr
+Note: Ablaut ie→o→o: biegen, bieten, fliegen, fliehen, kriechen, riechen, schieben, verlieren, ziehen. Aux hat generally; ist for change of state (es ist gefroren).
+Präsens: ich friere du frierst er friert wir frieren ihr friert Sie frieren
+Ind. Präteritum: ich fror du frorst er fror wir froren ihr frort Sie froren
+Sub. Präteritum: ich fröre du frörst er fröre wir frören ihr frört Sie frören
+Imperativs: frier, friert!
+Partizip I: frierend
+Partizip II: gefroren
+####
+zu schwingen
+Aux: hat
+Kontext: es
+Note: Ablaut i→a→u: binden, finden, klingen, singen, sinken, springen, stinken, trinken, verschwinden, zwingen.
+Präsens: ich schwinge du schwingst er schwingt wir schwingen ihr schwingt Sie schwingen
+Ind. Präteritum: ich schwang du schwangst er schwang wir schwangen ihr schwangt Sie schwangen
+Sub. Präteritum: ich schwänge du schwängest er schwänge wir schwängen ihr schwänget Sie schwängen
+Imperativs: schwing, schwingt!
+Partizip I: schwingend
+Partizip II: geschwungen
+####
+zu schwören
+Aux: hat
+Kontext: das
+Note: Ablaut ö→o→o. Konj. II: schwöre/schwüre (beide möglich).
+Präsens: ich schwöre du schwörst er schwört wir schwören ihr schwört Sie schwören
+Ind. Präteritum: ich schwur du schwurst er schwur wir schwuren ihr schwurt Sie schwuren
+Sub. Präteritum: ich schwüre du schwürst er schwüre wir schwüren ihr schwürt Sie schwüren
+Imperativs: schwör, schwört!
+Partizip I: schwörend
+Partizip II: geschworen
+####
+zu pfeifen
+Aux: hat
+Kontext: laut
+Note: Ablaut ei→i→i: gleichen, gleiten, greifen, leiden, reiten, schneiden, streichen, streiten.
+Präsens: ich pfeife du pfeifst er pfeift wir pfeifen ihr pfeift Sie pfeifen
+Ind. Präteritum: ich pfiff du pfiffst er pfiff wir pfiffen ihr pfifft Sie pfiffen
+Sub. Präteritum: ich pfiffe du pfiffest er pfiffe wir pfiffen ihr pfiffet Sie pfiffen
+Imperativs: pfeif, pfeift!
+Partizip I: pfeifend
+Partizip II: gepfiffen
+####
+zu empfehlen
+Aux: hat
+Kontext: das
+Note: Ablaut e→a→o: befehlen, brechen, gelten, helfen, nehmen, sprechen, stechen, stehlen, sterben, treffen, verbergen, verderben, werben, werfen. This verb doesn’t follow the conjugation of “fehlen”, which is completely regular.
+Präsens: ich empfehle du empfiehlst er empfiehlt wir empfehlen ihr empfehlt Sie empfehlen
+Ind. Präteritum: ich empfahl du empfahlst er empfahl wir empfahlen ihr empfahlt Sie empfahlen
+Sub. Präteritum: ich empföhle du empföhlst er empföhle wir empföhlen ihr empföhlt Sie empföhlen
+Imperativs: empfiehl! empfehlt!
+Partizip I: empfehlend
+Partizip II: empfohlen
+####
+zu beweisen
+Aux: hat
+Kontext: das
+Note: Ablaut ei→ie→ie: bleiben, gedeihen, leihen, reiben, scheiden, scheinen, schreiben, schreien, schweigen, steigen, treiben, vermeiden, verzeihen.
+Präsens: ich beweise du beweist er beweist wir beweisen ihr beweist Sie beweisen
+Ind. Präteritum: ich bewies du bewiesest er bewies wir bewiesen ihr bewiest Sie bewiesen
+Sub. Präteritum: ich bewiese du bewiesest er bewiese wir bewiesen ihr bewieset Sie bewiesen
+Imperativs: beweis, beweist!
+Partizip I: beweisend
+Partizip II: bewiesen
+####
+zu verbergen
+Aux: hat
+Kontext: es
+Note: Ablaut e→a→o: befehlen, brechen, empfehlen, gelten, helfen, nehmen, sprechen, stechen, stehlen, sterben, treffen, verderben, werben, werfen.
+Präsens: ich verberge du verbirgst er verbirgt wir verbergen ihr verbergt Sie verbergen
+Ind. Präteritum: ich verbarg du verbargst er verbarg wir verbargen ihr verbargt Sie verbargen
+Sub. Präteritum: ich verbärge du verbärgst er verbärge wir verbärgen ihr verbärgt Sie verbärgen
+Imperativs: verbirg! verbergt!
+Partizip I: verbergend
+Partizip II: verborgen
+####
+zu verzeihen
+Aux: hat
+Kontext: ihm
+Note: Ablaut ei→ie→ie: beweisen, bleiben, gedeihen, leihen, reiben, scheiden, scheinen, schreiben, schreien, schweigen, steigen, treiben, vermeiden.
+Präsens: ich verzeihe du verzeihst er verzeiht wir verzeihen ihr verzeiht Sie verzeihen
+Ind. Präteritum: ich verzieh du verziehst er verzieh wir verziehen ihr verzieht Sie verziehen
+Sub. Präteritum: ich verziehe du verziehest er verziehe wir verziehen ihr verziehet Sie verziehen
+Imperativs: verzeih, verzeiht!
+Partizip I: verzeihend
+Partizip II: verziehen
+####
+zu verderben
+Aux: hat
+Kontext: es
+Note: Ablaut e→a→o: befehlen, brechen, empfehlen, gelten, helfen, nehmen, sprechen, stechen, stehlen, sterben, treffen, verbergen, werben, werfen. Aux hat when transitive (ruining); ist when intransitive (spoiling).
+Präsens: ich verderbe du verdirbst er verdirbt wir verderben ihr verderbt Sie verderben
+Ind. Präteritum: ich verdarb du verdarbst er verdarb wir verdarben ihr verdarbt Sie verdarben
+Sub. Präteritum: ich verdürbe du verdürbst er verdürbe wir verdürben ihr verdürbt Sie verdürben
+Imperativs: verdirb! verderbt!
+Partizip I: verderbend
+Partizip II: verdorben
+####
+zu gleichen
+Aux: hat
+Kontext: ihm
+Note: Ablaut ei→i→i: gleiten, greifen, leiden, pfeifen, reiten, schneiden, streichen, streiten.
+Präsens: ich gleiche du gleichst er gleicht wir gleichen ihr gleicht Sie gleichen
+Ind. Präteritum: ich glich du glichst er glich wir glichen ihr glicht Sie glichen
+Sub. Präteritum: ich gliche du glichest er gliche wir glichen ihr glichet Sie glichen
+Imperativs: gleich, gleicht!
+Partizip I: gleichend
+Partizip II: geglichen
+####
+zu graben
+Aux: hat
+Kontext: ein Loch
+Note: Ablaut a→u→a: fahren, schlagen, tragen, waschen.
+Präsens: ich grabe du gräbst er gräbt wir graben ihr grabt Sie graben
+Ind. Präteritum: ich grub du grubst er grub wir gruben ihr grubt Sie gruben
+Sub. Präteritum: ich grübe du grübst er grübe wir grüben ihr grübt Sie grüben
+Imperativs: grab, grabt!
+Partizip I: grabend
+Partizip II: gegraben
+####
+zu gleiten
+Aux: ist
+Kontext: sanft
+Note: Ablaut ei→i→i: gleichen, greifen, leiden, pfeifen, reiten, schneiden, streichen, streiten.
+Präsens: ich gleite du gleitest er gleitet wir gleiten ihr gleitet Sie gleiten
+Ind. Präteritum: ich glitt du glittst er glitt wir glitten ihr glittet Sie glitten
+Sub. Präteritum: ich glitte du glittest er glitte wir glitten ihr glittet Sie glitten
+Imperativs: gleit, gleitet!
+Partizip I: gleitend
+Partizip II: geglitten
+####
+zu fliehen
+Aux: ist
+Kontext: schnell
+Note: Ablaut ie→o→o: biegen, bieten, fliegen, frieren, kriechen, riechen, schieben, verlieren, ziehen.
+Präsens: ich fliehe du fliehst er flieht wir fliehen ihr flieht Sie fliehen
+Ind. Präteritum: ich floh du flohst er floh wir flohen ihr floht Sie flohen
+Sub. Präteritum: ich flöhe du flöhst er flöhe wir flöhen ihr flöht Sie flöhen
+Imperativs: flieh, flieht!
+Partizip I: fliehend
+Partizip II: geflohen
+####
+zu geschehen
+Aux: ist
+Kontext: schnell
+Note: Unpersönlich: es geschieht. Sonderform: geschah, geschehen. Only the third person exists.
+Präsens: ich – du – er geschieht wir – ihr – Sie geschehen
+Ind. Präteritum: ich – du – er geschah wir – ihr – Sie geschahen
+Sub. Präteritum: ich – du – er geschähe wir – ihr – Sie geschähen
+Imperativs:
+Partizip I: geschehend
+Partizip II: geschehen
+####
+zu betrügen
+Aux: hat
+Kontext: ihn
+Note: Ablaut ü→o→o (wie lügen, trügen).
+Präsens: ich betrüge du betrügst er betrügt wir betrügen ihr betrügt Sie betrügen
+Ind. Präteritum: ich betrog du betrogst er betrog wir betrogen ihr betrogt Sie betrogen
+Sub. Präteritum: ich betröge du betrögst er betröge wir betrögen ihr betrögt Sie betrögen
+Imperativs: betrüg, betrügt!
+Partizip I: betrügend
+Partizip II: betrogen
+####
+zu befehlen
+Aux: hat
+Kontext: das
+Note: Ablaut e→a→o: brechen, empfehlen, gelten, helfen, nehmen, sprechen, stechen, stehlen, sterben, treffen, verbergen, verderben, werben, werfen.
+Präsens: ich befehle du befiehlst er befiehlt wir befehlen ihr befehlt Sie befehlen
+Ind. Präteritum: ich befahl du befahlst er befahl wir befahlen ihr befahlt Sie befahlen
+Sub. Präteritum: ich beföhle du beföhlst er beföhle wir beföhlen ihr beföhlt Sie beföhlen
+Imperativs: befiehl! befehlt!
+Partizip I: befehlend
+Partizip II: befohlen
+####
+zu blasen
+Aux: hat
+Kontext: laut
+Note: Ablaut a→ie→a: braten, fallen, halten, lassen, schlafen.
+Präsens: ich blase du bläst er bläst wir blasen ihr blast Sie blasen
+Ind. Präteritum: ich blies du bliest er blies wir bliesen ihr bliest Sie bliesen
+Sub. Präteritum: ich bliese du bliesest er bliese wir bliesen ihr blieset Sie bliesen
+Imperativs: blas, blast!
+Partizip I: blasend
+Partizip II: geblasen
+####
+zu gedeihen
+Aux: ist
+Kontext: gut
+Note: Ablaut ei→ie→ie: beweisen, bleiben, leihen, reiben, scheiden, scheinen, schreiben, schreien, schweigen, steigen, treiben, vermeiden, verzeihen.
+Präsens: ich gedeihe du gedeihst er gedeiht wir gedeihen ihr gedeiht Sie gedeihen
+Ind. Präteritum: ich gedieh du gediehst er gedieh wir gediehen ihr gedieht Sie gediehen
+Sub. Präteritum: ich gediehe du gediehest er gediehe wir gediehen ihr gediehet Sie gediehen
+Imperativs: gedeih, gedeiht!
+Partizip I: gedeihend
+Partizip II: gediehen
+####
+zu fressen
+Aux: hat
+Kontext: das Futter
+Note: Ablaut e→a→e: essen, geben, messen, sehen, treten.
+Präsens: ich fresse du frisst er frisst wir fressen ihr fresst Sie fressen
+Ind. Präteritum: ich fraß du fraßt er fraß wir fraßen ihr fraßt Sie fraßen
+Sub. Präteritum: ich fräße du fräßest er fräße wir fräßen ihr fräßet Sie fräßen
+Imperativs: friss! fresst!
+Partizip I: fressend
+Partizip II: gefressen
+####
+zu braten
+Aux: hat
+Kontext: das Fleisch
+Note: Ablaut a→ie→a: blasen, fallen, halten, lassen, schlafen.
+Präsens: ich brate du brätst er brät wir braten ihr bratet Sie braten
+Ind. Präteritum: ich briet du brietst er briet wir brieten ihr brietet Sie brieten
+Sub. Präteritum: ich briete du brietest er briete wir brieten ihr brietet Sie brieten
+Imperativs: brat, bratet!
+Partizip I: bratend
+Partizip II: gebraten
+####
+zu kriechen
+Aux: ist
+Kontext: langsam
+Note: Ablaut ie→o→o: biegen, bieten, fliegen, fliehen, frieren, riechen, schieben, verlieren, ziehen.
+Präsens: ich krieche du kriechst er kriecht wir kriechen ihr kriecht Sie kriechen
+Ind. Präteritum: ich kroch du krochst er kroch wir krochen ihr krocht Sie krochen
+Sub. Präteritum: ich kröche du kröchst er kröche wir kröchen ihr kröcht Sie kröchen
+Imperativs: kriech, kriecht!
+Partizip I: kriechend
+Partizip II: gekrochen
+####
+zu trügen
+Aux: hat
+Kontext: oft
+Note: Ablaut ü→o→o (wie lügen, betrügen). The subjunctive for “betrügen” (a more usual word for “to deceive”) is “betrüge”.
+Präsens: ich trüge du trügst er trügt wir trügen ihr trügt Sie trügen
+Ind. Präteritum: ich trog du trogst er trog wir trogen ihr trogt Sie trogen
+Sub. Präteritum: ich tröge du trögst er tröge wir trögen ihr trögt Sie trögen
+Imperativs: trüg, trügt!
+Partizip I: trügend
+Partizip II: getrogen
+####
+zu stinken
+Aux: hat
+Kontext: sehr
+Note: Ablaut i→a→u: binden, finden, klingen, schwingen, singen, sinken, springen, trinken, verschwinden, zwingen.
+Präsens: ich stinke du stinkst er stinkt wir stinken ihr stinkt Sie stinken
+Ind. Präteritum: ich stank du stankst er stank wir stanken ihr stankt Sie stanken
+Sub. Präteritum: ich stänke du stänkst er stänke wir stänken ihr stänkt Sie stänken
+Imperativs: stink, stinkt!
+Partizip I: stinkend
+Partizip II: gestunken
+####
+zu lügen
+Aux: hat
+Kontext: oft
+Note: Ablaut ü→o→o. Gleiche Klasse: betrügen, trügen.
+Präsens: ich lüge du lügst er lügt wir lügen ihr lügt Sie lügen
+Ind. Präteritum: ich log du logst er log wir logen ihr logt Sie logen
+Sub. Präteritum: ich löge du lögst er löge wir lögen ihr lögt Sie lögen
+Imperativs: lüg, lügt!
+Partizip I: lügend
+Partizip II: gelogen
+####
+zu leihen
+Aux: hat
+Kontext: ihm das
+Note: Ablaut ei→ie→ie: beweisen, bleiben, gedeihen, reiben, scheiden, scheinen, schreiben, schreien, schweigen, steigen, treiben, vermeiden, verzeihen.
+Präsens: ich leihe du leihst er leiht wir leihen ihr leiht Sie leihen
+Ind. Präteritum: ich lieh du liehst er lieh wir liehen ihr lieht Sie liehen
+Sub. Präteritum: ich liehe du liehest er liehe wir liehen ihr liehet Sie liehen
+Imperativs: leih, leiht!
+Partizip I: leihend
+Partizip II: geliehen
+####
+zu vermeiden
+Aux: hat
+Kontext: das
+Note: Ablaut ei→ie→ie: beweisen, bleiben, gedeihen, leihen, reiben, scheiden, scheinen, schreiben, schreien, schweigen, steigen, treiben, verzeihen.
+Präsens: ich vermeide du vermeidest er vermeidet wir vermeiden ihr vermeidet Sie vermeiden
+Ind. Präteritum: ich vermied du vermiedst er vermied wir vermieden ihr vermiedet Sie vermieden
+Sub. Präteritum: ich vermiede du vermiedest er vermiede wir vermieden ihr vermiedet Sie vermieden
+Imperativs: vermeid, vermeidet!
+Partizip I: vermeidend
+Partizip II: vermieden
+####
+zu zwingen
+Aux: hat
+Kontext: ihn
+Note: Ablaut i→a→u: binden, finden, klingen, schwingen, singen, sinken, springen, stinken, trinken, verschwinden.
 Präsens: ich zwinge du zwingst er zwingt wir zwingen ihr zwingt Sie zwingen
 Ind. Präteritum: ich zwang du zwangst er zwang wir zwangen ihr zwangt Sie zwangen
 Sub. Präteritum: ich zwänge du zwängest er zwänge wir zwängen ihr zwänget Sie zwängen
 Imperativs: zwing, zwingt!
 Partizip I: zwingend
 Partizip II: gezwungen
+####
+zu scheiden
+Aux: hat
+Kontext: das
+Note: Ablaut ei→ie→ie: beweisen, bleiben, gedeihen, leihen, reiben, scheinen, schreiben, schreien, schweigen, steigen, treiben, vermeiden, verzeihen. Aux hat when transitive; ist when intransitive (sich scheiden).
+Präsens: ich scheide du scheidest er scheidet wir scheiden ihr scheidet Sie scheiden
+Ind. Präteritum: ich schied du schiedst er schied wir schieden ihr schiedet Sie schieden
+Sub. Präteritum: ich schiede du schiedest er schiede wir schieden ihr schiedet Sie schieden
+Imperativs: scheid, scheidet!
+Partizip I: scheidend
+Partizip II: geschieden

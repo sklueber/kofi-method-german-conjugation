@@ -1,23 +1,39 @@
 ge_deck_id = 391834738
 ge_deck_name = 'KOFI German'
 
-tense_order = ["tag:Infinitiv", "tag:Partizip_I", "tag:Partizip_II",
-               "tag:Imperativs", "tag:Präsens", "tag:Indikativ_Präteritum",
-               "tag:Konjunktiv_II_Präteritum"]
-person_order = ["tag:ich", "tag:du", "tag:er/sie/es",
-                "tag:wir", "tag:ihr", "tag:sie/Sie", "tag:ihr/Sie"]
+tense_order = ["tag:Infinitiv", "tag:Imperativs", "tag:Präsens",
+               "tag:Indikativ_Präteritum", "tag:Partizip_I", "tag:Partizip_II",
+               "tag:Konjunktiv_I", "tag:Konjunktiv_II_Präteritum"]
+person_order = ["ich", "du", "er/sie/es",
+                "wir", "ihr", "sie/Sie", "ihr/Sie"]
 
 
 modal_verbs = ["können", "müssen", "wollen", "sollen", "dürfen", "mögen"]
 
 templates = {
-    "Präsens": "⊙ Jetzt gerade, ⊙<br>{2} <span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span> über die Vergangenheit.",
-    "Ind. Präteritum": "← Zu dieser Zeit, oft, ←<br>{2} <span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span> gestern über die Vergangenheit",
-    "Sub. Präteritum": "↫ Es war überraschend, dass ↫<br>{2} <span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span> gestern über die Vergangenheit",
-    "Imperativs": "Bitte, Mann, <br><span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span> jetzt!",
-    "Partizip I": "Beim <span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span> denkt er an die Vergangenheit",
-    "Partizip II": "Das Objekt is <span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span> worden",
-    "Infinitiv": "Das Verb in<br><span class=\"cloze_hilite\"> er {1} </span><br>ist zu <span class=\"de_verb\">{{{{c1::{0}}}}}</span>"
+    # (header, sentence_template)
+    # {0}=form {1}=inf {2}=person+" " (cap at sentence start) {3}=aux+" " {4}=bare person {5}=context
+    # ⊙ = now/present; {5} = context after verb, before period
+    "Präsens":          ("⊙ Im Moment ⊙",  "{2}<span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span> gerade{5}."),
+    # ← = simple past (narrative); {5} = context after verb
+    "Ind. Präteritum":  ("← Damals ←",     "{2}<span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span>{5}."),
+    # 〰 = reported/indirect (Konjunktiv I); dass-clause is verb-final → {5} context goes before verb
+    # Sentence repeats "Er sagt, dass" so TTS reads a full grammatical clause; header is display only
+    "Konjunktiv I":     ("〰 Er sagt, dass 〰", "Er sagt, dass {2}{5}<span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span>."),
+    # ↫ = hypothetical/counterfactual (Konjunktiv II); {5} = context after verb, before sofort
+    "Sub. Präteritum":  ("↫ Im Traum ↫",   "{2}<span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span> sofort{5}."),
+    # ! = command; {4} = bare person (du / ihr/Sie) shown in header; {5} = context after doch
+    "Imperativs":       ("! ({4}) !",       "Bitte, <span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span> doch{5}!"),
+    # ✦ = simultaneous action (Partizip I used as adverbial participle); no context slot
+    "Partizip I":       ("✦ Gleichzeitig ✦", "<span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span> verließ er den Raum."),
+    # ↙ = completed/done (Partizip II in Perfekt; {3} = auxiliary hat/ist); {5} = context before PP (SOV)
+    "Partizip II":      ("↙ Geschehen ↙",  "Er {3}{5}<span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span>."),
+    # ∞ = base form / no tense / no person; {1} = 3rd-person present; no context slot
+    "Infinitiv":        ("∞ Grundform ∞",  "Er {1}.<br>Er versucht, zu <span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span>."),
+    # like Infinitiv but {5} = object inserted before "zu" (for sein/haben/werden)
+    "Infinitiv_zu_obj": ("∞ Grundform ∞",  "Er {1}.<br>Er versucht, {5}zu <span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span>."),
+    # for modals: infinitive appears after "will"
+    "Infinitiv_modal":  ("∞ Grundform ∞",  "Er {1}.<br>Er will <span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span>."),
 }
 
 # Borrowed from Lisardo https://www.asiteaboutnothing.net/w_ultimate_spanish_conjugation.html#tags
