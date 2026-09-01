@@ -19,7 +19,7 @@ templates = {
     "Ind. Präteritum":  ("← Damals ←",     "{2}<span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span>{5}."),
     # 〰 = reported/indirect (Konjunktiv I); dass-clause is verb-final → {5} context goes before verb
     # Sentence repeats "Er sagt, dass" so TTS reads a full grammatical clause; header is display only
-    "Konjunktiv I":     ("〰 Er sagt, dass 〰", "Er sagt, dass {2}{5}<span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span>."),
+    "Konjunktiv I":     ("〰 Er sagt, dass 〰", "Er sagt, dass {2}{5} <span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span>."),
     # ↫ = hypothetical/counterfactual (Konjunktiv II); {5} = context after verb, before sofort
     "Sub. Präteritum":  ("↫ Im Traum ↫",   "{2}<span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span> sofort{5}."),
     # ! = command; {4} = bare person (du / ihr/Sie) shown in header; {5} = context after doch
