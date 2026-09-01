@@ -162,6 +162,7 @@ def create_anki_deck(verb_data):
 
     for note, _ in ordered_notes:
         my_deck.add_note(note)
+        note.tags = ["KOFI-German::" + tag.replace(":", "::", 1) for tag in note.tags]
 
     return my_deck
 
