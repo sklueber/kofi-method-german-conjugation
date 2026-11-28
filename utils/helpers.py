@@ -1,5 +1,5 @@
 import genanki
-from .constants import modal_verbs, tense_order, person_order
+from .constants import modal_verbs, tag_prefix, tense_order, person_order
 
 # sein/haben/werden come first, then modals, then all other verbs
 auxiliary_verbs = ["sein", "haben", "werden"]
@@ -43,11 +43,9 @@ def parse_verb_file(filename):
 
 def verb_summary(ordered_notes):
     verb_count = {}
-    for note_tuple in ordered_notes:
-        note = note_tuple[0]
-        verb_tag = next((tag for tag in note.tags if tag.startswith('verb:')), None)
-        if verb_tag:
-            verb = verb_tag.split(':')[1]
+    for _, metadata in ordered_notes:
+        verb = metadata['verb']
+        if verb:
             verb_count[verb] = verb_count.get(verb, 0) + 1
 
     with open("summary_ordered.txt", "w", encoding="utf-8") as file:
@@ -85,7 +83,7 @@ def get_tags(tense, verb, subject=None):
     elif tense == "Sub. Präteritum":
         tense = "Konjunktiv II Präteritum"
     tense = tense.replace(" ", "_")
-    tags = [f"tense:{tense}", f"verb:{verb}"]
+    tags = [f"tense::{tense}", f"verb::{verb}"]
 
     if verb.endswith("en"):
         tags.append("ends_in_en")
@@ -96,28 +94,22 @@ def get_tags(tense, verb, subject=None):
 
     if subject is not None:
         if subject == "er":
-            tags.append("person:er/sie/es")
+            tags.append("person::er/sie/es")
         elif subject == "Sie":
-            tags.append("person:sie/Sie")
+            tags.append("person::sie/Sie")
         else:
-            tags.append(f"person:{subject}")
+            tags.append(f"person::{subject}")
 
     if verb in modal_verbs:
         tags.append("modal_verb")
-    return tags
+    return [f"{tag_prefix}::{tag}" for tag in tags]
 
 
 def order_notes(notes):
-    custom_tense_order = []
-    for str in tense_order:
-        custom_tense_order.append(str.replace("tag:", ""))
-
     # Group notes by verb
     verb_groups = {}
     for note in notes:
-        verb_tag = next(
-            (tag for tag in note[0].tags if tag.startswith("verb:")), None)
-        verb = verb_tag.split(":")[1] if verb_tag else None
+        verb = note[1]['verb']
         if verb:
             if verb not in verb_groups:
                 verb_groups[verb] = []
@@ -125,14 +117,11 @@ def order_notes(notes):
 
     # Sort function based on tense and person
     def sort_key(note):
-        tense_tag = next(
-            (tag for tag in note[0].tags if tag.startswith("tense:")), None)
-        tense = tense_tag.split(":")[1] if tense_tag else None
-        person_tag = next(
-            (tag for tag in note[0].tags if tag.startswith("person:")), None)
-        person = person_tag.split(":", 1)[1] if person_tag else None
-        tense_index = custom_tense_order.index(
-            tense) if tense in custom_tense_order else len(custom_tense_order)
+        metadata = note[1]
+        tense = metadata['tense']
+        person = metadata['person']
+        tense_index = tense_order.index(
+            tense) if tense in tense_order else len(tense_order)
         person_index = person_order.index(
             person) if person in person_order else len(person_order)
         return tense_index, person_index
@@ -156,11 +145,13 @@ def order_notes(notes):
 
 
 def make_note(model, header, sentence, note, tags):
+    tense_prefix = f"{tag_prefix}::tense::"
+    person_prefix = f"{tag_prefix}::person::"
+    verb_prefix = f"{tag_prefix}::verb::"
 
-    # Extract tense name from tags
-    tense_name = next((tag.replace("tense:", "") for tag in tags if "tense:" in tag), None)
-    person = next((tag.split(":", 1)[1] for tag in tags if tag.startswith("person:")), None)
-    verb = next((tag.split(":", 1)[1] for tag in tags if tag.startswith("verb:")), None)
+    tense_name = next((tag.removeprefix(tense_prefix) for tag in tags if tag.startswith(tense_prefix)), None)
+    person = next((tag.removeprefix(person_prefix) for tag in tags if tag.startswith(person_prefix)), None)
+    verb = next((tag.removeprefix(verb_prefix) for tag in tags if tag.startswith(verb_prefix)), None)
 
     my_note = genanki.Note(
         model=model,
@@ -171,7 +162,7 @@ def make_note(model, header, sentence, note, tags):
 
     # Metadata to order cards later
     metadata = {
-        'is_modal': any(tag == "modal_verb" for tag in tags),
+        'is_modal': any(tag == f"{tag_prefix}::modal_verb" for tag in tags),
         'tense': tense_name,
         'person': person,
         'verb': verb,

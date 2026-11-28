@@ -139,37 +139,37 @@ https://jakubmarian.com/list-of-irregular-strong-german-verbs/
 
 List of Tags:
 1. By Person
-- tag:person:ich
-- tag:person:du
-- tag:person:er/sie/es
-- tag:person:wir
-- tag:person:ihr
-- tag:person:sie/Sie
-- tag:person:ihr/Sie
+- tag:KOFI-German::person::ich
+- tag:KOFI-German::person::du
+- tag:KOFI-German::person::er/sie/es
+- tag:KOFI-German::person::wir
+- tag:KOFI-German::person::ihr
+- tag:KOFI-German::person::sie/Sie
+- tag:KOFI-German::person::ihr/Sie
 
 2. By Tense
-- tag:tense:Infinitiv
-- tag:tense:Imperativs
-- tag:tense:Präsens
-- tag:tense:Indikativ_Präteritum
-- tag:tense:Partizip_I
-- tag:tense:Partizip_II
-- tag:tense:Konjunktiv_I
-- tag:tense:Konjunktiv_II_Präteritum
+- tag:KOFI-German::tense::Infinitiv
+- tag:KOFI-German::tense::Imperativs
+- tag:KOFI-German::tense::Präsens
+- tag:KOFI-German::tense::Indikativ_Präteritum
+- tag:KOFI-German::tense::Partizip_I
+- tag:KOFI-German::tense::Partizip_II
+- tag:KOFI-German::tense::Konjunktiv_I
+- tag:KOFI-German::tense::Konjunktiv_II_Präteritum
 
 3. By Verb Ending
-- tag:ends_in_en
-- tag:ends_in_ern
-- tag:ends_in_eln
+- tag:KOFI-German::ends_in_en
+- tag:KOFI-German::ends_in_ern
+- tag:KOFI-German::ends_in_eln
 
 4. By German Verb Name
-- tag:verb:sterben
-- tag:verb:kriechen
-- tag:verb:messen
+- tag:KOFI-German::verb::sterben
+- tag:KOFI-German::verb::kriechen
+- tag:KOFI-German::verb::messen
 … etc. from verb list
 
 5. Misc Tags
-- tag:modal_verb
+- tag:KOFI-German::modal_verb
 
 ## Conjugation Forms Included
 
@@ -192,7 +192,7 @@ I on the other hand will choose to remove it, BUT, not for modal verbs where it 
 If you would like to do the same follow these instructions:
 1. From the main Anki screen click on top button "Browse"
 2. You should see a search field with placeholder text saying "Search cards/notes..."
-3. Type in the text within the parentheses -> ("deck:KOFI German" tag:tense:Konjunktiv_II_Präteritum -tag:modal_verb)
+3. Type in the text within the parentheses -> ("deck:KOFI German" tag:KOFI-German::tense::Konjunktiv_II_Präteritum -tag:KOFI-German::modal_verb)
 4. Click on the first field and then scroll all the way to bottom. Shift + Left Click on the last field.
 5. Right click → Cards → Suspend
 

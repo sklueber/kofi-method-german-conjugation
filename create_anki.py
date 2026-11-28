@@ -26,7 +26,7 @@ def get_sentence_template(tense, form, infinitive, person="", auxiliary="", cont
     # Context goes before the verb in SOV positions (dass-clause, Perfekt, Infinitiv_zu_obj); after elsewhere
     if context:
         if tense in ("Konjunktiv I", "Partizip II", "Infinitiv_zu_obj"):
-            context_html = f'<span class="de_hint">{context}</span>'
+            context_html = f'<span class="de_hint">{context}</span> '
         else:
             context_html = f' <span class="de_hint">{context}</span>'
     else:
@@ -139,7 +139,7 @@ def create_anki_deck(verb_data):
 
             # INFINITIV — contrast 3rd-person present vs infinitive for all verbs
             third_person_present = conjugations["Präsens"].split()[5]
-            aux_objects = {"sein": "pünktlich ", "haben": "Geduld ", "werden": "Lehrer "}
+            aux_objects = {"sein": "pünktlich", "haben": "Geduld", "werden": "Lehrer"}
             if verb_name in modal_verbs:
                 inf_tense = "Infinitiv_modal"
                 inf_context = ""
@@ -162,7 +162,6 @@ def create_anki_deck(verb_data):
 
     for note, _ in ordered_notes:
         my_deck.add_note(note)
-        note.tags = ["KOFI-German::" + tag.replace(":", "::", 1) for tag in note.tags]
 
     return my_deck
 

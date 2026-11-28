@@ -1,9 +1,10 @@
 ge_deck_id = 391834738
 ge_deck_name = 'KOFI German'
+tag_prefix = 'KOFI-German'
 
-tense_order = ["tag:Infinitiv", "tag:Imperativs", "tag:Präsens",
-               "tag:Indikativ_Präteritum", "tag:Partizip_I", "tag:Partizip_II",
-               "tag:Konjunktiv_I", "tag:Konjunktiv_II_Präteritum"]
+tense_order = ["Infinitiv", "Imperativs", "Präsens",
+               "Indikativ_Präteritum", "Partizip_I", "Partizip_II",
+               "Konjunktiv_I", "Konjunktiv_II_Präteritum"]
 person_order = ["ich", "du", "er/sie/es",
                 "wir", "ihr", "sie/Sie", "ihr/Sie"]
 
@@ -19,7 +20,7 @@ templates = {
     "Ind. Präteritum":  ("← Damals ←",     "{2}<span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span>{5}."),
     # 〰 = reported/indirect (Konjunktiv I); dass-clause is verb-final → {5} context goes before verb
     # Sentence repeats "Er sagt, dass" so TTS reads a full grammatical clause; header is display only
-    "Konjunktiv I":     ("〰 Er sagt, dass 〰", "Er sagt, dass {2}{5} <span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span>."),
+    "Konjunktiv I":     ("〰 Er sagt, dass 〰", "Er sagt, dass {2}{5}<span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span>."),
     # ↫ = hypothetical/counterfactual (Konjunktiv II); {5} = context after verb, before sofort
     "Sub. Präteritum":  ("↫ Im Traum ↫",   "{2}<span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span> sofort{5}."),
     # ! = command; {4} = bare person (du / ihr/Sie) shown in header; {5} = context after doch
