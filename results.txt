@@ -2997,11 +2997,7 @@ NOTE: Unpersönlich: es geschieht. Sonderform: geschah, geschehen. Only the thir
 ↫ Im Traum ↫<br>Sie <span class="de_verb">{{c1::geschähen::geschehen}}</span> sofort <span class="de_hint">schnell</span>.
 ✦ Gleichzeitig ✦<br><span class="de_verb">{{c1::geschehend::geschehen}}</span> verließ er den Raum.
 ↙ Geschehen ↙<br>Er ist <span class="de_hint">schnell</span> <span class="de_verb">{{c1::geschehen::geschehen}}</span>.
-〰 Er sagt, dass 〰<br>Er sagt, dass ich <span class="de_hint">schnell</span> <span class="de_verb">{{c1::geschehe::geschehen}}</span>.
-〰 Er sagt, dass 〰<br>Er sagt, dass du <span class="de_hint">schnell</span> <span class="de_verb">{{c1::geschehest::geschehen}}</span>.
 〰 Er sagt, dass 〰<br>Er sagt, dass er <span class="de_hint">schnell</span> <span class="de_verb">{{c1::geschehe::geschehen}}</span>.
-〰 Er sagt, dass 〰<br>Er sagt, dass wir <span class="de_hint">schnell</span> <span class="de_verb">{{c1::geschehen::geschehen}}</span>.
-〰 Er sagt, dass 〰<br>Er sagt, dass ihr <span class="de_hint">schnell</span> <span class="de_verb">{{c1::geschehet::geschehen}}</span>.
 〰 Er sagt, dass 〰<br>Er sagt, dass Sie <span class="de_hint">schnell</span> <span class="de_verb">{{c1::geschehen::geschehen}}</span>.
 ∞ Grundform ∞<br>Er geschieht.<br>Er versucht, zu <span class="de_verb">{{c1::geschehen::geschieht}}</span>.
 VERB: betrügen

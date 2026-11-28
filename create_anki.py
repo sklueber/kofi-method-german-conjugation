@@ -129,8 +129,16 @@ def create_anki_deck(verb_data):
 
                         all_notes.append(make_note(kofi_model, header, sentence, note, tags))
 
-            # KONJUNKTIV I — derived from infinitive stem
+            # KONJUNKTIV I — derived from infinitive stem (only for persons present in Präsens)
+            praesens = conjugations["Präsens"].split()
+            valid_persons = {
+                praesens[i].strip("!,")
+                for i in range(0, len(praesens), 2)
+                if praesens[i + 1].strip("!,") != "–"
+            }
             for person, form in get_konjunktiv1_forms(verb_name).items():
+                if person not in valid_persons:
+                    continue
                 header, sentence = get_sentence_template("Konjunktiv I", form, verb_name, person, context=context)
                 file.write(f"{header}<br>{sentence}\n")
                 tags = get_tags("Konjunktiv I", verb_name, person)
