@@ -116,7 +116,7 @@ orientation_examples, .orientation_examples {
   color: rgb(210, 142, 2);
 }
 
-.de_hint {  /* on the back card, additional text with the answer, e.g. */ (gestern über die Vergangenheit)
+.de_hint {  /* on the back card, additional text with the answer, e.g. (gestern über die Vergangenheit) */
   text-align: left;
   color: #999;
 }
@@ -303,6 +303,6 @@ Snippets:
 }
 
 .orange {
-  color: rgb(255, 128, 64);"
+  color: rgb(255, 128, 64);
 }
 """

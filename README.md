@@ -211,5 +211,5 @@ You should still give a glance at the other forms and can do so through [Duden.d
 ## Steps to setup
 
 1. Install [uv](https://github.com/astral-sh/uv) and run `uv sync` to install dependencies.
-2. Run `python create_anki.py` to generate `kofi_german_conjugation.apkg`.
+2. Run `uv run python create_anki.py` to generate `kofi_german_conjugation.apkg`.
 3. Import the `.apkg` file into Anki. TTS audio is handled automatically by Anki — no external services required.

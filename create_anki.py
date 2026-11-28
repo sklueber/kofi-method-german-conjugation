@@ -38,7 +38,7 @@ def get_sentence_template(tense, form, infinitive, person="", auxiliary="", cont
     )
     sentence = sentence_template.format(
         form, infinitive, person_with_space, auxiliary_with_space, person, context_html
-    ).replace("[...]", f"{{c1::{form}}}")
+    )
     return header, sentence
 
 
